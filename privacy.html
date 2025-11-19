@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Privacy - eStore Bootstrap Template</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/drift-zoom/drift-basic.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: eStore
+  * Template URL: https://bootstrapmade.com/estore-bootstrap-ecommerce-template/
+  * Updated: Apr 26 2025 with Bootstrap v5.3.5
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="privacy-page">
+
+  <header id="header" class="header position-relative">
+    <!-- Top Bar -->
+    <div class="top-bar py-2">
+      <div class="container-fluid container-xl">
+        <div class="row align-items-center">
+
+          <div class="col-lg-4 d-none d-lg-flex">
+            <div class="top-bar-item">
+              <i class="bi bi-telephone-fill me-2"></i>
+              <span>Butuh bantuan? Hubungi kami: </span>
+              <a href="https://wa.me/+62895639068080">+62 8956 3906 8080</a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-12 text-center">
+            <div class="announcement-slider swiper init-swiper">
+              <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": 1,
+              "direction": "vertical",
+              "effect": "slide"
+            }
+          </script>
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">🚚 Gratis ongkir min. belanja Rp 100.000</div>
+                <div class="swiper-slide">💰 Garansi 30 hari uang kembali.</div>
+                <div class="swiper-slide">🎁 Diskon 20% untuk pesanan pertamamu!</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 d-none d-lg-block">
+            <div class="d-flex justify-content-end">
+
+              <div class="top-bar-item dropdown me-3">
+                <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown">
+                  <i class="bi bi-translate me-2"></i>ID </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#"><i class="bi bi-check2 me-2 selected-icon"></i>Bahasa
+                      Indonesia</a></li>
+                  <li><a class="dropdown-item" href="#">Segera Hadir</a></li>
+                </ul>
+              </div>
+
+              <div class="top-bar-item dropdown">
+                <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown">
+                  <i class="bi bi-cash-coin me-2"></i>IDR </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#"><i class="bi bi-check2 me-2 selected-icon"></i>IDR (Rupiah)</a>
+                  </li>
+                  <li><a class="dropdown-item" href="#">USD (Dollar)</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Header -->
+    <div class="main-header">
+      <div class="container-fluid container-xl">
+        <div class="d-flex py-3 align-items-center justify-content-between">
+
+          <!-- Logo -->
+          <a href="index.html" class="logo d-flex align-items-center">
+            <!-- Uncomment the line below if you also wish to use an image logo -->
+            <!-- <img src="assets/img/logo.webp" alt=""> -->
+            <h1 class="sitename">eStore</h1>
+          </a>
+
+          <!-- Search -->
+          <form action="category.html" method="GET" class="search-form desktop-search-form">
+            <div class="input-group">
+
+              <input type="text" name="keyword" class="form-control" placeholder="Search for products">
+
+              <button class="btn" type="submit">
+                <i class="bi bi-search"></i>
+              </button>
+            </div>
+          </form>
+
+          <!-- Actions -->
+          <div class="header-actions d-flex align-items-center justify-content-end">
+
+            <!-- Mobile Search Toggle -->
+            <button class="header-action-btn mobile-search-toggle d-xl-none" type="button" data-bs-toggle="collapse"
+              data-bs-target="#mobileSearch" aria-expanded="false" aria-controls="mobileSearch">
+              <i class="bi bi-search"></i>
+            </button>
+
+            <!-- Mobile Navigation Toggle -->
+            <i class="mobile-nav-toggle d-xl-none bi bi-list me-0"></i>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <div class="header-nav">
+      <div class="container-fluid container-xl">
+        <div class="position-relative">
+          <nav id="navmenu" class="navmenu">
+            <ul>
+              <li><a href="index.html" class="active">Beranda</a></li>
+              <li><a href="about.html">Tentang Kami</a></li>
+              <li><a href="category.html">Belanja</a></li>
+
+              <li class="dropdown"><a href="#"><span>Informasi</span> <i
+                    class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                  <li><a href="faq.html">FAQ</a></li>
+                  <li><a href="shiping-info.html">Info Pengiriman</a></li>
+                  <li><a href="return-policy.html">Kebijakan Retur</a></li>
+
+                  <li class="dropdown"><a href="#"><span>Lainnya</span> <i
+                        class="bi bi-chevron-down toggle-dropdown"></i></a>
+                    <ul>
+                      <li><a href="blog.html">Blog & Artikel</a></li>
+                      <li><a href="privacy.html">Kebijakan Privasi</a></li>
+                      <li><a href="tos.html">Syarat & Ketentuan</a></li>
+                      <li><a href="blog-details.html">Detail Artikel</a></li>
+                      <li><a href="404.html">Halaman Eror</a></li>
+                    </ul>
+                  </li>
+
+                  <li><a href="checkout.html">Checkout</a></li>
+                  <li><a href="product-details.html">Detail Produk</a></li>
+                </ul>
+              </li>
+
+              <li><a href="contact.html">Kontak</a></li>
+
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Search Form -->
+    <div class="collapse" id="mobileSearch">
+      <div class="container">
+        <form class="search-form">
+          <div class="input-group">
+            <input type="text" class="form-control" placeholder="Search for products">
+            <button class="btn" type="submit">
+              <i class="bi bi-search"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title light-background">
+      <div class="container d-lg-flex justify-content-between align-items-center">
+        <h1 class="mb-2 mb-lg-0">Privacy</h1>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">Privacy</li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Privacy Section -->
+    <section id="privacy" class="privacy section">
+
+      <div class="container" data-aos="fade-up">
+        <!-- Header -->
+        <div class="privacy-header" data-aos="fade-up">
+          <div class="header-content">
+            <div class="last-updated">Tanggal Berlaku: 13 November 2025</div>
+            <h1>Kebijakan Privasi</h1>
+            <p class="intro-text">
+              Kebijakan Privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan, dan melindungi data pribadi
+              Anda ketika menggunakan layanan e-commerce kami. Kami berkomitmen menjaga kerahasiaan dan keamanan data
+              pelanggan.
+            </p>
+          </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="privacy-content" data-aos="fade-up">
+          <!-- Introduction -->
+          <div class="content-section">
+            <h2>1. Pendahuluan</h2>
+            <p>
+              Dengan menggunakan layanan di situs e-commerce kami, Anda menyetujui pengumpulan dan penggunaan informasi
+              sesuai dengan Kebijakan Privasi ini. Kami berusaha transparan dalam pengelolaan data pelanggan agar Anda
+              merasa aman saat berbelanja.
+            </p>
+          </div>
+
+          <!-- Information Collection -->
+          <div class="content-section">
+            <h2>2. Informasi yang Kami Kumpulkan</h2>
+            <p>Kami mengumpulkan beberapa jenis data untuk memberikan layanan terbaik kepada pelanggan kami:</p>
+
+            <h3>2.1 Data yang Anda Berikan</h3>
+            <ul>
+              <li>Nama lengkap dan alamat pengiriman</li>
+              <li>Nomor telepon dan alamat email</li>
+              <li>Informasi pembayaran (seperti nomor rekening atau e-wallet)</li>
+              <li>Data transaksi dan riwayat pembelian</li>
+            </ul>
+
+            <h3>2.2 Data Otomatis</h3>
+            <ul>
+              <li>Alamat IP dan jenis perangkat yang digunakan</li>
+              <li>Aktivitas pengguna di situs (klik, waktu kunjungan, dan halaman yang diakses)</li>
+              <li>Data lokasi saat Anda mengaktifkan fitur lokasi</li>
+            </ul>
+          </div>
+
+          <!-- Use of Information -->
+          <div class="content-section">
+            <h2>3. Penggunaan Informasi</h2>
+            <p>Informasi Anda digunakan untuk keperluan berikut:</p>
+            <ul>
+              <li>Memproses pesanan dan pengiriman produk</li>
+              <li>Mengelola akun dan riwayat pembelian</li>
+              <li>Mengirim pemberitahuan terkait transaksi dan status pesanan</li>
+              <li>Mengirimkan promosi atau penawaran khusus (jika Anda menyetujuinya)</li>
+              <li>Meningkatkan pengalaman pengguna dan keamanan situs</li>
+            </ul>
+          </div>
+
+          <!-- Information Sharing -->
+          <div class="content-section">
+            <h2>4. Pembagian Informasi</h2>
+            <p>Kami tidak menjual atau menyewakan data pribadi Anda kepada pihak mana pun. Namun, kami dapat membagikan
+              data kepada pihak ketiga terpercaya untuk tujuan berikut:</p>
+            <ul>
+              <li>Partner logistik untuk pengiriman produk</li>
+              <li>Penyedia layanan pembayaran (gateway, bank, atau e-wallet)</li>
+              <li>Kepatuhan terhadap hukum dan peraturan pemerintah yang berlaku</li>
+            </ul>
+          </div>
+
+          <!-- Data Security -->
+          <div class="content-section">
+            <h2>5. Keamanan Data</h2>
+            <p>
+              Kami menerapkan berbagai langkah keamanan untuk melindungi data Anda dari akses tidak sah, termasuk:
+            </p>
+            <ul>
+              <li>Enkripsi SSL untuk semua transaksi online</li>
+              <li>Penyimpanan data di server dengan perlindungan keamanan tinggi</li>
+              <li>Akses terbatas hanya untuk staf yang berwenang</li>
+            </ul>
+          </div>
+
+          <!-- User Rights -->
+          <div class="content-section">
+            <h2>6. Hak Pengguna</h2>
+            <p>Anda memiliki hak atas data pribadi Anda, termasuk untuk:</p>
+            <ul>
+              <li>Meminta salinan data pribadi Anda</li>
+              <li>Memperbarui atau memperbaiki data yang tidak akurat</li>
+              <li>Meminta penghapusan data pribadi Anda dari sistem kami</li>
+              <li>Menghentikan langganan promosi atau notifikasi</li>
+            </ul>
+          </div>
+
+          <!-- Policy Updates -->
+          <div class="content-section">
+            <h2>7. Perubahan Kebijakan Privasi</h2>
+            <p>
+              Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu untuk mencerminkan perubahan praktik atau
+              peraturan hukum. Tanggal pembaruan terakhir akan selalu tertera di bagian atas halaman ini.
+            </p>
+          </div>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="privacy-contact" data-aos="fade-up">
+          <h2>Hubungi Kami</h2>
+          <p>Jika Anda memiliki pertanyaan atau permintaan terkait Kebijakan Privasi ini, silakan hubungi kami melalui:
+          </p>
+          <div class="contact-details">
+            <p><strong>Email:</strong> -</p>
+            <p><strong>WhatsApp:</strong> <a href="https://wa.me/62895639068080" target="_blank">+62 895-6390-68080</a>
+            </p>
+            <p><strong>Alamat:</strong> Indonesia</p>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+    <!-- /Privacy Section -->
+
+  </main>
+
+  <footer id="footer" class="footer">
+    <div class="footer-newsletter">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center">
+            <h2>Bergabung Jadi Member</h2>
+            <p>Dapatkan penawaran spesial, hadiah gratis, dan promo eksklusif hanya untuk member kami.</p>
+
+            <form onsubmit="sendToWhatsApp(event)" class="php-email-form">
+              <div class="newsletter-form d-flex">
+                <input type="email" id="email" name="email" placeholder="Masukkan alamat email Anda" required>
+                <button type="submit">Gabung Sekarang</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function sendToWhatsApp(event) {
+        event.preventDefault(); // mencegah reload halaman
+        const email = document.getElementById('email').value;
+        const phoneNumber = '+62895639068080';
+        const message = `Halo, saya ingin bergabung menjadi member dengan email: ${email}`;
+        const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+        window.open(url, '_blank');
+      }
+    </script>
+
+    <div class="footer-main">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-3 col-md-6 col-sm-12">
+            <div class="footer-widget footer-about">
+              <a href="index.html" class="logo">
+                <span class="sitename">eStore</span>
+              </a>
+              <p>Toko kami menyediakan produk kualitas terbaik dengan harga terjangkau. Temukan semua kebutuhan fashion
+                dan gaya hidup Anda di sini.</p>
+              <div class="footer-contact mt-4">
+                <div class="contact-item">
+                  <i class="bi bi-geo-alt"></i>
+                  <span>Jl. Merdeka No. 123, Jakarta, Indonesia</span>
+                </div>
+                <div class="contact-item">
+                  <i class="bi bi-telephone"></i>
+                  <span>+62 812 3456 7890</span>
+                </div>
+                <div class="contact-item">
+                  <i class="bi bi-envelope"></i>
+                  <span>info@tokoanda.com</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6 col-sm-6">
+            <div class="footer-widget">
+              <h4>Belanja</h4>
+              <ul class="footer-links">
+                <li><a href="category.html">Produk Terbaru</a></li>
+                <li><a href="category.html">Produk Terlaris</a></li>
+                <li><a href="category.html">Pakaian Wanita</a></li>
+                <li><a href="category.html">Pakaian Pria</a></li>
+                <li><a href="category.html">Aksesoris</a></li>
+                <li><a href="category.html">Diskon & Promo</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6 col-sm-6">
+            <div class="footer-widget">
+              <h4>Bantuan</h4>
+              <ul class="footer-links">
+                <li><a href="faq.html">Pusat Bantuan (FAQ)</a></li>
+                <li><a href="#">Lacak Pesanan</a></li>
+                <li><a href="shiping-info.html">Info Pengiriman</a></li>
+                <li><a href="return-policy.html">Pengembalian & Penukaran</a></li>
+                <li><a href="privacy.html">Kebijakan Privasi</a></li>
+                <li><a href="contact.html">Hubungi Kami</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6 col-sm-6">
+            <div class="footer-widget">
+              <h4>Perusahaan</h4>
+              <ul class="footer-links">
+                <li><a href="about.html">Tentang Kami</a></li>
+                <li><a href="about.html#careers">Karier</a></li>
+                <li><a href="blog.html">Blog & Media</a></li>
+                <li><a href="#">Program Afiliasi</a></li>
+                <li><a href="tos.html">Syarat & Ketentuan</a></li>
+                <li><a href="about.html#investors">Investor</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 col-sm-6">
+            <div class="footer-widget">
+              <h4>Unduh Aplikasi Kami</h4>
+              <p>Belanja lebih mudah dengan aplikasi mobile kami</p>
+              <div class="app-buttons">
+                <a href="#" class="app-btn">
+                  <i class="bi bi-apple"></i>
+                  <span>App Store</span>
+                </a>
+                <a href="#" class="app-btn">
+                  <i class="bi bi-google-play"></i>
+                  <span>Google Play</span>
+                </a>
+              </div>
+              <div class="social-links mt-4">
+                <h5>Ikuti Kami</h5>
+                <div class="social-icons">
+                  <a href="404.html" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                  <a href="404.html" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                  <a href="404.html" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                  <a href="404.html" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+                  <a href="404.html" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+                  <a href="404.html" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+
+        <div class="payment-methods d-flex align-items-center justify-content-center">
+          <span>We Accept:</span>
+          <div class="payment-icons">
+            <i class="bi bi-credit-card" aria-label="Credit Card"></i>
+            <i class="bi bi-paypal" aria-label="PayPal"></i>
+            <i class="bi bi-apple" aria-label="Apple Pay"></i>
+            <i class="bi bi-google" aria-label="Google Pay"></i>
+            <i class="bi bi-shop" aria-label="Shop Pay"></i>
+            <i class="bi bi-cash" aria-label="Cash on Delivery"></i>
+          </div>
+        </div>
+
+        <div class="legal-links">
+          <a href="tos.html">Terms of Service</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="tos.html">Cookies Settings</a>
+        </div>
+
+        <div class="copyright text-center">
+          <p>© <span>Copyright</span> <strong class="sitename">eStore</strong>. All Rights Reserved.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/drift-zoom/Drift.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

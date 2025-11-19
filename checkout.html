@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Checkout - eStore Bootstrap Template</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/drift-zoom/drift-basic.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: eStore
+  * Template URL: https://bootstrapmade.com/estore-bootstrap-ecommerce-template/
+  * Updated: Apr 26 2025 with Bootstrap v5.3.5
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="checkout-page">
+
+  <header id="header" class="header position-relative">
+    <!-- Top Bar -->
+    <div class="top-bar py-2">
+      <div class="container-fluid container-xl">
+        <div class="row align-items-center">
+
+          <div class="col-lg-4 d-none d-lg-flex">
+            <div class="top-bar-item">
+              <i class="bi bi-telephone-fill me-2"></i>
+              <span>Butuh bantuan? Hubungi kami: </span>
+              <a href="https://wa.me/+62895639068080">+62 8956 3906 8080</a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-12 text-center">
+            <div class="announcement-slider swiper init-swiper">
+              <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": 1,
+              "direction": "vertical",
+              "effect": "slide"
+            }
+          </script>
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">🚚 Gratis ongkir min. belanja Rp 100.000</div>
+                <div class="swiper-slide">💰 Garansi 30 hari uang kembali.</div>
+                <div class="swiper-slide">🎁 Diskon 20% untuk pesanan pertamamu!</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 d-none d-lg-block">
+            <div class="d-flex justify-content-end">
+
+              <div class="top-bar-item dropdown me-3">
+                <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown">
+                  <i class="bi bi-translate me-2"></i>ID </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#"><i class="bi bi-check2 me-2 selected-icon"></i>Bahasa
+                      Indonesia</a></li>
+                  <li><a class="dropdown-item" href="#">Segera Hadir</a></li>
+                </ul>
+              </div>
+
+              <div class="top-bar-item dropdown">
+                <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown">
+                  <i class="bi bi-cash-coin me-2"></i>IDR </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#"><i class="bi bi-check2 me-2 selected-icon"></i>IDR (Rupiah)</a>
+                  </li>
+                  <li><a class="dropdown-item" href="#">USD (Dollar)</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Header -->
+    <div class="main-header">
+      <div class="container-fluid container-xl">
+        <div class="d-flex py-3 align-items-center justify-content-between">
+
+          <!-- Logo -->
+          <a href="index.html" class="logo d-flex align-items-center">
+            <!-- Uncomment the line below if you also wish to use an image logo -->
+            <!-- <img src="assets/img/logo.webp" alt=""> -->
+            <h1 class="sitename">eStore</h1>
+          </a>
+
+          <!-- Search -->
+          <form action="category.html" method="GET" class="search-form desktop-search-form">
+            <div class="input-group">
+
+              <input type="text" name="keyword" class="form-control" placeholder="Search for products">
+
+              <button class="btn" type="submit">
+                <i class="bi bi-search"></i>
+              </button>
+            </div>
+          </form>
+
+          <!-- Actions -->
+          <div class="header-actions d-flex align-items-center justify-content-end">
+
+            <!-- Mobile Search Toggle -->
+            <button class="header-action-btn mobile-search-toggle d-xl-none" type="button" data-bs-toggle="collapse"
+              data-bs-target="#mobileSearch" aria-expanded="false" aria-controls="mobileSearch">
+              <i class="bi bi-search"></i>
+            </button>
+
+            <!-- Mobile Navigation Toggle -->
+            <i class="mobile-nav-toggle d-xl-none bi bi-list me-0"></i>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <div class="header-nav">
+      <div class="container-fluid container-xl">
+        <div class="position-relative">
+          <nav id="navmenu" class="navmenu">
+            <ul>
+              <li><a href="index.html" class="active">Beranda</a></li>
+              <li><a href="about.html">Tentang Kami</a></li>
+              <li><a href="category.html">Belanja</a></li>
+
+              <li class="dropdown"><a href="#"><span>Informasi</span> <i
+                    class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                  <li><a href="faq.html">FAQ</a></li>
+                  <li><a href="shiping-info.html">Info Pengiriman</a></li>
+                  <li><a href="return-policy.html">Kebijakan Retur</a></li>
+
+                  <li class="dropdown"><a href="#"><span>Lainnya</span> <i
+                        class="bi bi-chevron-down toggle-dropdown"></i></a>
+                    <ul>
+                      <li><a href="blog.html">Blog & Artikel</a></li>
+                      <li><a href="privacy.html">Kebijakan Privasi</a></li>
+                      <li><a href="tos.html">Syarat & Ketentuan</a></li>
+                      <li><a href="blog-details.html">Detail Artikel</a></li>
+                      <li><a href="404.html">Halaman Eror</a></li>
+                    </ul>
+                  </li>
+
+                  <li><a href="checkout.html">Checkout</a></li>
+                  <li><a href="product-details.html">Detail Produk</a></li>
+                </ul>
+              </li>
+
+              <li><a href="contact.html">Kontak</a></li>
+
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Search Form -->
+    <div class="collapse" id="mobileSearch">
+      <div class="container">
+        <form class="search-form">
+          <div class="input-group">
+            <input type="text" class="form-control" placeholder="Search for products">
+            <button class="btn" type="submit">
+              <i class="bi bi-search"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title light-background">
+      <div class="container d-lg-flex justify-content-between align-items-center">
+        <h1 class="mb-2 mb-lg-0">Checkout</h1>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">Checkout</li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Checkout Section -->
+    <section id="checkout" class="checkout section">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row">
+
+          <!-- ===== BAGIAN FORM ANDA (DIUBAH MENJADI LEBAR PENUH) ===== -->
+          <div class="col-lg-12">
+            <!-- Checkout Form -->
+            <div class="checkout-container" data-aos="fade-up">
+              <form class="checkout-form">
+                <!-- Customer Information -->
+                <div class="checkout-section" id="customer-info">
+                  <div class="section-header">
+                    <div class="section-number">1</div>
+                    <h3>Customer Information</h3>
+                  </div>
+                  <div class="section-content">
+                    <div class="row">
+                      <div class="col-md-6 form-group">
+                        <label for="first-name">First Name</label>
+                        <input type="text" name="first-name" class="form-control" id="first-name"
+                          placeholder="Your First Name" required="">
+                      </div>
+                      <div class="col-md-6 form-group">
+                        <label for="last-name">Last Name</label>
+                        <input type="text" name="last-name" class="form-control" id="last-name"
+                          placeholder="Your Last Name" required="">
+                      </div>
+                    </div>
+                    <div class="form-group">
+                      <label for="email">Email Address</label>
+                      <input type="email" class="form-control" name="email" id="email" placeholder="Your Email"
+                        required="">
+                    </div>
+                    <div class="form-group">
+                      <label for="phone">Phone Number</label>
+                      <input type="tel" class="form-control" name="phone" id="phone" placeholder="Your Phone Number"
+                        required="">
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Shipping Address -->
+                <div class="checkout-section" id="shipping-address">
+                  <div class="section-header">
+                    <div class="section-number">2</div>
+                    <h3>Shipping Address</h3>
+                  </div>
+                  <div class="section-content">
+                    <div class="form-group">
+                      <label for="address">Street Address</label>
+                      <input type="text" class="form-control" name="address" id="address" placeholder="Street Address"
+                        required="">
+                    </div>
+                    <div class="form-group">
+                      <label for="apartment">Apartment, Suite, etc. (optional)</label>
+                      <input type="text" class="form-control" name="apartment" id="apartment"
+                        placeholder="Apartment, Suite, Unit, etc.">
+                    </div>
+                    <div class="row">
+                      <div class="col-md-4 form-group">
+                        <label for="city">City</label>
+                        <input type="text" name="city" class="form-control" id="city" placeholder="City" required="">
+                      </div>
+                      <div class="col-md-4 form-group">
+                        <label for="state">State</label>
+                        <input type="text" name="state" class="form-control" id="state" placeholder="State" required="">
+                      </div>
+                      <div class="col-md-4 form-group">
+                        <label for="zip">ZIP Code</label>
+                        <input type="text" name="zip" class="form-control" id="zip" placeholder="ZIP Code" required="">
+                      </div>
+                    </div>
+                    <div class="form-group">
+                      <label for="country">Country</label>
+                      <select class="form-select" id="country" name="country" required="">
+                        <option value="">Select Country</option>
+                      </select>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="save-address" name="save-address">
+                      <label class="form-check-label" for="save-address">
+                        Save this address for future orders
+                      </label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="billing-same" name="billing-same" checked="">
+                      <label class="form-check-label" for="billing-same">
+                        Billing address same as shipping
+                      </label>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Payment Method -->
+                <div class="checkout-section" id="payment-method">
+                  <div class="section-header">
+                    <div class="section-number">3</div>
+                    <h3>Payment Method</h3>
+                  </div>
+                  <div class="section-content">
+                    <div class="payment-options">
+                      <div class="payment-option active">
+                        <input type="radio" name="payment-method" id="credit-card" checked="">
+                        <label for="credit-card">
+                          <span class="payment-icon"><i class="bi bi-credit-card-2-front"></i></span>
+                          <span class="payment-label">Credit / Debit Card</span>
+                        </label>
+                      </div>
+                      <div class="payment-option">
+                        <input type="radio" name="payment-method" id="paypal">
+                        <label for="paypal">
+                          <span class="payment-icon"><i class="bi bi-paypal"></i></span>
+                          <span class="payment-label">PayPal</span>
+                        </label>
+                      </div>
+                      <div class="payment-option">
+                        <input type="radio" name="payment-method" id="apple-pay">
+                        <label for="apple-pay">
+                          <span class="payment-icon"><i class="bi bi-apple"></i></span>
+                          <span class="payment-label">Apple Pay</span>
+                        </label>
+                      </div>
+                    </div>
+
+                    <div class="payment-details" id="credit-card-details">
+                      <div class="form-group">
+                        <label for="card-number">Card Number</label>
+                        <div class="card-number-wrapper">
+                          <input type="text" class="form-control" name="card-number" id="card-number"
+                            placeholder="1234 5678 9012 3456" required="">
+                          <div class="card-icons">
+                            <i class="bi bi-credit-card-2-front"></i>
+                            <i class="bi bi-credit-card"></i>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="row">
+                        <div class="col-md-6 form-group">
+                          <label for="expiry">Expiration Date</label>
+                          <input type="text" class="form-control" name="expiry" id="expiry" placeholder="MM/YY"
+                            required="">
+                        </div>
+                        <div class="col-md-6 form-group">
+                          <label for="cvv">Security Code (CVV)</label>
+                          <div class="cvv-wrapper">
+                            <input type="text" class="form-control" name="cvv" id="cvv" placeholder="123" required="">
+                            <span class="cvv-hint" data-bs-toggle="tooltip" data-bs-placement="top"
+                              title="3-digit code on the back of your card">
+                              <i class="bi bi-question-circle"></i>
+                            </span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="form-group">
+                        <label for="card-name">Name on Card</label>
+                        <input type="text" class="form-control" name="card-name" id="card-name" placeholder="John Doe"
+                          required="">
+                      </div>
+                    </div>
+
+                    <div class="payment-details d-none" id="paypal-details">
+                      <p class="payment-info">You will be redirected to PayPal to complete your purchase securely.</p>
+                    </div>
+
+                    <div class="payment-details d-none" id="apple-pay-details">
+                      <p class="payment-info">You will be prompted to authorize payment with Apple Pay.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Order Review -->
+                <div class="checkout-section" id="order-review">
+                  <div class="section-header">
+                    <div class="section-number">4</div>
+                    <h3>Review &amp; Place Order</h3>
+                  </div>
+                  <div class="section-content">
+                    <div class="form-check terms-check">
+                      <input class="form-check-input" type="checkbox" id="terms" name="terms" required="">
+                      <label class="form-check-label" for="terms">
+                        I agree to the <a href="#" data-bs-toggle="modal" data-bs-target="#termsModal">Terms and
+                          Conditions</a> and <a href="#" data-bs-toggle="modal" data-bs-target="#privacyModal">Privacy
+                          Policy</a>
+                      </label>
+                    </div>
+                    <div class="success-message d-none">Your order has been placed successfully! Thank you for your
+                      purchase.</div>
+                    <div class="place-order-container">
+                      <button type="button" id="whatsapp-order-btn" class="btn btn-primary place-order-btn w-100">
+                        <span class="btn-text">Pesan via WhatsApp</span>
+                        <span class="btn-price ms-2" id="wa-total-price">Rp 0</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- ===== TAMBAHAN: BAGIAN ORDER SUMMARY (5 KOLOM) ===== -->
+          <!-- Ini adalah bagian yang hilang yang mengisi ruang kosong -->
+          <!-- 
+        <div class="col-lg-5">
+          <div class="order-summary" data-aos="fade-up" data-aos-delay="200">
+            <div class="order-summary-header">
+              <h3>Order Summary</h3>
+              <span class="item-count">2 Items</span>
+            </div>
+            <div class="order-summary-content">
+              <div class="order-items">
+                <div class="order-item">
+                  <div class="order-item-image">
+                    <img src="https://placehold.co/80x80/eee/aaa?text=Produk+1" alt="Produk 1">
+                  </div>
+                  <div class="order-item-details">
+                    <h4>Nama Produk Keren</h4>
+                    <div class="order-item-variant">Warna: Hitam, Ukuran: L</div>
+                    <div class="order-item-price">
+                      <span class="quantity">1 x</span>
+                      <span class="price">$120.00</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="order-item">
+                  <div class="order-item-image">
+                    <img src="https://placehold.co/80x80/eee/aaa?text=Produk+2" alt="Produk 2">
+                  </div>
+                  <div class="order-item-details">
+                    <h4>Produk Lain</h4>
+                    <div class="order-item-variant">Warna: Putih</div>
+                    <div class="order-item-price">
+                      <span class="quantity">2 x</span>
+                      <span class="price">$50.48</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="promo-code">
+                <div class="input-group">
+                  <input type="text" class="form-control" placeholder="Promo Code">
+                  <button class="btn btn-outline-primary" type="button">Apply</button>
+                </div>
+              </div>
+
+              <div class="order-totals">
+                <div>
+                  <span>Subtotal</span>
+                  <span>$220.96</span>
+                </div>
+                <div>
+                  <span>Shipping</span>
+                  <span>$20.00</span>
+                </div>
+                <div>
+                  <span>Total</span>
+                  <span>$240.96</span>
+                </div>
+              </div>
+
+              <div class="secure-checkout">
+                <div class="secure-checkout-header">
+                  <i class="bi bi-shield-lock"></i> Secure Checkout
+                </div>
+                <div class="payment-icons">
+                  <i class="bi bi-visa"></i>
+                  <i class="bi bi-mastercard"></i>
+                  <i class="bi bi-paypal"></i>
+                  <i class="bi bi-apple"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+          <!-- ===== AKHIR DARI BAGIAN TAMBAHAN ===== -->
+        </div><!-- Akhir dari .row -->
+
+        <div class="modal fade" id="termsModal" tabindex="-1" aria-labelledby="termsModalLabel" aria-hidden="true">
+          <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h5 class="modal-title" id="termsModalLabel">Syarat & Ketentuan</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <h6>1. Umum</h6>
+                <p>Selamat datang di eStore. Dengan melakukan pemesanan di website ini, Anda dianggap telah membaca dan
+                  menyetujui syarat dan ketentuan yang berlaku.</p>
+
+                <h6>2. Pemesanan</h6>
+                <ul>
+                  <li>Pemesanan dilakukan dengan mengisi formulir checkout yang akan diarahkan ke WhatsApp Admin.</li>
+                  <li>Pastikan data nama, alamat, dan nomor telepon yang Anda masukkan sudah benar.</li>
+                  <li>Ketersediaan stok dapat berubah sewaktu-waktu. Admin akan mengonfirmasi ketersediaan saat Anda
+                    mengirim pesan WhatsApp.</li>
+                </ul>
+
+                <h6>3. Pembayaran</h6>
+                <ul>
+                  <li>Metode pembayaran akan diinformasikan oleh Admin melalui WhatsApp (Transfer Bank / E-Wallet).</li>
+                  <li>Pesanan akan diproses setelah bukti pembayaran diterima (kecuali sistem COD jika tersedia).</li>
+                </ul>
+
+                <h6>4. Pengiriman</h6>
+                <ul>
+                  <li>Barang akan dikirim menggunakan ekspedisi yang disepakati.</li>
+                  <li>Nomor resi akan diberikan maksimal 1x24 jam setelah pengiriman.</li>
+                  <li>Keterlambatan pengiriman oleh pihak ekspedisi di luar tanggung jawab kami, namun kami akan
+                    membantu memantau.</li>
+                </ul>
+
+                <h6>5. Pengembalian Barang (Retur)</h6>
+                <p>Komplain barang rusak/kurang wajib menyertakan <strong>Video Unboxing</strong> tanpa terputus. Tanpa
+                  video, komplain tidak dapat kami proses.</p>
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Saya Mengerti</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal fade" id="privacyModal" tabindex="-1" aria-labelledby="privacyModalLabel" aria-hidden="true">
+          <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h5 class="modal-title" id="privacyModalLabel">Kebijakan Privasi</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <p>e-commerce sangat menghargai privasi data pelanggan kami. Berikut adalah penjelasan mengenai data
+                  yang
+                  kami kumpulkan:</p>
+
+                <h6>1. Data yang Kami Kumpulkan</h6>
+                <p>Kami hanya mengumpulkan data yang Anda masukkan pada formulir checkout, meliputi:</p>
+                <ul>
+                  <li>Nama Lengkap</li>
+                  <li>Nomor Telepon / WhatsApp</li>
+                  <li>Alamat Pengiriman Lengkap</li>
+                </ul>
+
+                <h6>2. Penggunaan Data</h6>
+                <p>Data tersebut <strong>HANYA</strong> digunakan untuk keperluan:</p>
+                <ul>
+                  <li>Memproses pesanan Anda.</li>
+                  <li>Menghubungi Anda terkait konfirmasi pesanan.</li>
+                  <li>Keperluan pengiriman barang oleh pihak ekspedisi.</li>
+                </ul>
+
+                <h6>3. Keamanan Data</h6>
+                <p>Kami menjamin tidak akan menjual, menyebarkan, atau membagikan data pribadi Anda kepada pihak ketiga
+                  manapun di luar kepentingan pengiriman pesanan.</p>
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Saya Mengerti</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section><!-- /Checkout Section -->
+
+    <!-- Anda perlu memuat Bootstrap JS (dan Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>
+
+    <!-- Script untuk payment method (opsional, tapi bagus) -->
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        // Inisialisasi Tooltip
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+          return new bootstrap.Tooltip(tooltipTriggerEl)
+        });
+
+        // Logika untuk menampilkan detail pembayaran
+        const paymentRadios = document.querySelectorAll('input[name="payment-method"]');
+        const creditCardDetails = document.getElementById('credit-card-details');
+        const paypalDetails = document.getElementById('paypal-details');
+        const applePayDetails = document.getElementById('apple-pay-details');
+
+        paymentRadios.forEach(radio => {
+          radio.addEventListener('change', function () {
+            // Sembunyikan semua
+            creditCardDetails.classList.add('d-none');
+            paypalDetails.classList.add('d-none');
+            applePayDetails.classList.add('d-none');
+
+            // Tampilkan yang dipilih
+            if (document.getElementById('credit-card').checked) {
+              creditCardDetails.classList.remove('d-none');
+            } else if (document.getElementById('paypal').checked) {
+              paypalDetails.classList.remove('d-none');
+            } else if (document.getElementById('apple-pay').checked) {
+              applePayDetails.classList.remove('d-none');
+            }
+
+            // Update status 'active' pada label
+            document.querySelectorAll('.payment-option').forEach(opt => opt.classList.remove('active'));
+            this.closest('.payment-option').classList.add('active');
+          });
+        });
+
+      });
+    </script>
+
+  </main>
+
+  <footer id="footer" class="footer">
+    <div class="footer-newsletter">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center">
+            <h2>Bergabung Jadi Member</h2>
+            <p>Dapatkan penawaran spesial, hadiah gratis, dan promo eksklusif hanya untuk member kami.</p>
+
+            <form onsubmit="sendToWhatsApp(event)" class="php-email-form">
+              <div class="newsletter-form d-flex">
+                <input type="email" id="email" name="email" placeholder="Masukkan alamat email Anda" required>
+                <button type="submit">Gabung Sekarang</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function sendToWhatsApp(event) {
+        event.preventDefault(); // mencegah reload halaman
+        const email = document.getElementById('email').value;
+        const phoneNumber = '+62895639068080';
+        const message = `Halo, saya ingin bergabung menjadi member dengan email: ${email}`;
+        const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+        window.open(url, '_blank');
+      }
+    </script>
+
+    <div class="footer-main">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-3 col-md-6 col-sm-12">
+            <div class="footer-widget footer-about">
+              <a href="index.html" class="logo">
+                <span class="sitename">eStore</span>
+              </a>
+              <p>Toko kami menyediakan produk kualitas terbaik dengan harga terjangkau. Temukan semua kebutuhan fashion
+                dan gaya hidup Anda di sini.</p>
+              <div class="footer-contact mt-4">
+                <div class="contact-item">
+                  <i class="bi bi-geo-alt"></i>
+                  <span>Jl. Merdeka No. 123, Jakarta, Indonesia</span>
+                </div>
+                <div class="contact-item">
+                  <i class="bi bi-telephone"></i>
+                  <span>+62 812 3456 7890</span>
+                </div>
+                <div class="contact-item">
+                  <i class="bi bi-envelope"></i>
+                  <span>info@tokoanda.com</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6 col-sm-6">
+            <div class="footer-widget">
+              <h4>Belanja</h4>
+              <ul class="footer-links">
+                <li><a href="category.html">Produk Terbaru</a></li>
+                <li><a href="category.html">Produk Terlaris</a></li>
+                <li><a href="category.html">Pakaian Wanita</a></li>
+                <li><a href="category.html">Pakaian Pria</a></li>
+                <li><a href="category.html">Aksesoris</a></li>
+                <li><a href="category.html">Diskon & Promo</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6 col-sm-6">
+            <div class="footer-widget">
+              <h4>Bantuan</h4>
+              <ul class="footer-links">
+                <li><a href="faq.html">Pusat Bantuan (FAQ)</a></li>
+                <li><a href="#">Lacak Pesanan</a></li>
+                <li><a href="shiping-info.html">Info Pengiriman</a></li>
+                <li><a href="return-policy.html">Pengembalian & Penukaran</a></li>
+                <li><a href="privacy.html">Kebijakan Privasi</a></li>
+                <li><a href="contact.html">Hubungi Kami</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6 col-sm-6">
+            <div class="footer-widget">
+              <h4>Perusahaan</h4>
+              <ul class="footer-links">
+                <li><a href="about.html">Tentang Kami</a></li>
+                <li><a href="about.html#careers">Karier</a></li>
+                <li><a href="blog.html">Blog & Media</a></li>
+                <li><a href="#">Program Afiliasi</a></li>
+                <li><a href="tos.html">Syarat & Ketentuan</a></li>
+                <li><a href="about.html#investors">Investor</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 col-sm-6">
+            <div class="footer-widget">
+              <h4>Unduh Aplikasi Kami</h4>
+              <p>Belanja lebih mudah dengan aplikasi mobile kami</p>
+              <div class="app-buttons">
+                <a href="#" class="app-btn">
+                  <i class="bi bi-apple"></i>
+                  <span>App Store</span>
+                </a>
+                <a href="#" class="app-btn">
+                  <i class="bi bi-google-play"></i>
+                  <span>Google Play</span>
+                </a>
+              </div>
+              <div class="social-links mt-4">
+                <h5>Ikuti Kami</h5>
+                <div class="social-icons">
+                  <a href="404.html" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                  <a href="404.html" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                  <a href="404.html" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                  <a href="404.html" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+                  <a href="404.html" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+                  <a href="404.html" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+
+        <div class="payment-methods d-flex align-items-center justify-content-center">
+          <span>We Accept:</span>
+          <div class="payment-icons">
+            <i class="bi bi-credit-card" aria-label="Credit Card"></i>
+            <i class="bi bi-paypal" aria-label="PayPal"></i>
+            <i class="bi bi-apple" aria-label="Apple Pay"></i>
+            <i class="bi bi-google" aria-label="Google Pay"></i>
+            <i class="bi bi-shop" aria-label="Shop Pay"></i>
+            <i class="bi bi-cash" aria-label="Cash on Delivery"></i>
+          </div>
+        </div>
+
+        <div class="legal-links">
+          <a href="tos.html">Terms of Service</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="tos.html">Cookies Settings</a>
+        </div>
+
+        <div class="copyright text-center">
+          <p>© <span>Copyright</span> <strong class="sitename">eStore</strong>. All Rights Reserved.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/drift-zoom/Drift.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/checkout.js"></script>
+
+</body>
+
+</html>

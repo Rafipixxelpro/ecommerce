@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Index - eStore Bootstrap Template</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/drift-zoom/drift-basic.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: eStore
+  * Template URL: https://bootstrapmade.com/estore-bootstrap-ecommerce-template/
+  * Updated: Apr 26 2025 with Bootstrap v5.3.5
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header position-relative">
+    <!-- Top Bar -->
+    <div class="top-bar py-2">
+      <div class="container-fluid container-xl">
+        <div class="row align-items-center">
+
+          <div class="col-lg-4 d-none d-lg-flex">
+            <div class="top-bar-item">
+              <i class="bi bi-telephone-fill me-2"></i>
+              <span>Butuh bantuan? Hubungi kami: </span>
+              <a href="https://wa.me/+62895639068080">+62 8956 3906 8080</a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-12 text-center">
+            <div class="announcement-slider swiper init-swiper">
+              <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": 1,
+              "direction": "vertical",
+              "effect": "slide"
+            }
+          </script>
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">🚚 Gratis ongkir min. belanja Rp 100.000</div>
+                <div class="swiper-slide">💰 Garansi 30 hari uang kembali.</div>
+                <div class="swiper-slide">🎁 Diskon 20% untuk pesanan pertamamu!</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 d-none d-lg-block">
+            <div class="d-flex justify-content-end">
+
+              <div class="top-bar-item dropdown me-3">
+                <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown">
+                  <i class="bi bi-translate me-2"></i>ID </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#"><i class="bi bi-check2 me-2 selected-icon"></i>Bahasa
+                      Indonesia</a></li>
+                  <li><a class="dropdown-item" href="#">Segera Hadir</a></li>
+                </ul>
+              </div>
+
+              <div class="top-bar-item dropdown">
+                <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown">
+                  <i class="bi bi-cash-coin me-2"></i>IDR </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#"><i class="bi bi-check2 me-2 selected-icon"></i>IDR (Rupiah)</a>
+                  </li>
+                  <li><a class="dropdown-item" href="#">USD (Dollar)</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Header -->
+    <div class="main-header">
+      <div class="container-fluid container-xl">
+        <div class="d-flex py-3 align-items-center justify-content-between">
+
+          <!-- Logo -->
+          <a href="index.html" class="logo d-flex align-items-center">
+            <!-- Uncomment the line below if you also wish to use an image logo -->
+            <!-- <img src="assets/img/logo.webp" alt=""> -->
+            <h1 class="sitename">eStore</h1>
+          </a>
+
+          <!-- Search -->
+          <form action="category.html" method="GET" class="search-form desktop-search-form">
+            <div class="input-group">
+
+              <input type="text" name="keyword" class="form-control" placeholder="Search for products">
+
+              <button class="btn" type="submit">
+                <i class="bi bi-search"></i>
+              </button>
+            </div>
+          </form>
+
+          <!-- Actions -->
+          <div class="header-actions d-flex align-items-center justify-content-end">
+
+            <!-- Mobile Search Toggle -->
+            <button class="header-action-btn mobile-search-toggle d-xl-none" type="button" data-bs-toggle="collapse"
+              data-bs-target="#mobileSearch" aria-expanded="false" aria-controls="mobileSearch">
+              <i class="bi bi-search"></i>
+            </button>
+
+            <!-- Mobile Navigation Toggle -->
+            <i class="mobile-nav-toggle d-xl-none bi bi-list me-0"></i>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <div class="header-nav">
+      <div class="container-fluid container-xl">
+        <div class="position-relative">
+          <nav id="navmenu" class="navmenu">
+            <ul>
+              <li><a href="index.html" class="active">Beranda</a></li>
+              <li><a href="about.html">Tentang Kami</a></li>
+              <li><a href="category.html">Belanja</a></li>
+
+              <li class="dropdown"><a href="#"><span>Informasi</span> <i
+                    class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                  <li><a href="faq.html">FAQ</a></li>
+                  <li><a href="shiping-info.html">Info Pengiriman</a></li>
+                  <li><a href="return-policy.html">Kebijakan Retur</a></li>
+
+                  <li class="dropdown"><a href="#"><span>Lainnya</span> <i
+                        class="bi bi-chevron-down toggle-dropdown"></i></a>
+                    <ul>
+                      <li><a href="blog.html">Blog & Artikel</a></li>
+                      <li><a href="privacy.html">Kebijakan Privasi</a></li>
+                      <li><a href="tos.html">Syarat & Ketentuan</a></li>
+                      <li><a href="blog-details.html">Detail Artikel</a></li>
+                      <li><a href="404.html">Halaman Eror</a></li>
+                    </ul>
+                  </li>
+
+                  <li><a href="checkout.html">Checkout</a></li>
+                  <li><a href="product-details.html">Detail Produk</a></li>
+                </ul>
+              </li>
+
+              <li><a href="contact.html">Kontak</a></li>
+
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Search Form -->
+    <div class="collapse" id="mobileSearch">
+      <div class="container">
+        <form class="search-form">
+          <div class="input-group">
+            <input type="text" class="form-control" placeholder="Search for products">
+            <button class="btn" type="submit">
+              <i class="bi bi-search"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+
+      <img src="assets/img/hero.webp" alt="Banner selamat datang" data-aos="fade-in">
+
+      <div class="container d-flex flex-column align-items-center">
+        <h2 data-aos="fade-up" data-aos-delay="100">SELAMAT DATANG DI TOKO KAMI</h2>
+        <p data-aos="fade-up" data-aos-delay="200">Menyediakan produk berkualitas untuk semua kebutuhan Anda.</p>
+        <div class="d-flex mt-4" data-aos="fade-up" data-aos-delay="300">
+          <a href="#about" class="btn-get-started">Lihat Tentang Kami</a>
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6 order-1 order-lg-2" data-aos="fade-up" data-aos-delay="100">
+            <img src="assets/img/about.webp" class="img-fluid" alt="Toko kami yang melayani pelanggan">
+          </div>
+
+          <div class="col-lg-6 order-2 order-lg-1 content" data-aos="fade-up" data-aos-delay="200">
+            <h3>Tentang Toko Kami: Kualitas & Kepercayaan Sejak 2020</h3>
+            <p class="fst-italic">
+              Kami memulai toko ini dengan satu misi: menyediakan produk terbaik dengan layanan pelanggan yang tidak ada
+              duanya. Kami percaya belanja online harus mudah, aman, dan menyenangkan.
+            </p>
+            <ul>
+              <li><i class="bi bi-check-circle"></i> <span>Jaminan Produk 100% Original dan Berkualitas.</span></li>
+              <li><i class="bi bi-check-circle"></i> <span>Pengiriman Cepat dan Aman ke Seluruh Indonesia.</span></li>
+              <li><i class="bi bi-check-circle"></i> <span>Layanan Pelanggan Ramah yang siap membantu Anda 24/7.</span>
+              </li>
+            </ul>
+            <a href="about.html" class="read-more"><span>tentang kami</span><i class="bi bi-arrow-right"></i></a>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /About Section1 -->
+
+    <!-- Info Cards Section -->
+    <section id="info-cards" class="info-cards section light-background">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4 justify-content-center">
+          <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+            <div class="info-card text-center">
+              <div class="icon-box">
+                <i class="bi bi-truck"></i>
+              </div>
+              <h3>Gratis Ongkir</h3>
+              <p>Nikmati pengiriman gratis ke seluruh Indonesia dengan minimal belanja tertentu. Pesanan Anda aman
+                sampai tujuan.</p>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+            <div class="info-card text-center">
+              <div class="icon-box">
+                <i class="bi bi-piggy-bank"></i>
+              </div>
+              <h3>Garansi Uang Kembali</h3>
+              <p>Produk tidak sesuai? Kami berikan jaminan 100% uang kembali dalam 30 hari. Belanja tanpa rasa khawatir.
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+            <div class="info-card text-center">
+              <div class="icon-box">
+                <i class="bi bi-percent"></i>
+              </div>
+              <h3>Diskon & Promo</h3>
+              <p>Dapatkan penawaran spesial, diskon musiman, dan promo eksklusif untuk pelanggan setia kami setiap
+                minggunya.</p>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="500">
+            <div class="info-card text-center">
+              <div class="icon-box">
+                <i class="bi bi-headset"></i>
+              </div>
+              <h3>Layanan 24/7</h3>
+              <p>Tim kami siap membantu Anda kapan saja. Hubungi kami jika ada pertanyaan seputar produk atau pesanan
+                Anda.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Info Cards Section -->
+
+    <!-- Promo Cards Section -->
+<section id="promo-cards" class="promo-cards section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+            <div class="promo-card card-1">
+              <div class="promo-content">
+                <p class="small-text">Koleksi Aksesori</p>
+                <h3 class="promo-title">Tas Tangan Premium</h3>
+                <p class="promo-description">Tampil elegan dengan koleksi tas kulit berkualitas tinggi. Desain terbaru
+                  untuk setiap gaya.</p>
+                <a href="category.html?keyword=Tas" class="btn-shop">Shop Now</a>
+              </div>
+              <div class="promo-image">
+                <img src="assets/img/product/product-1.webp" alt="Tas Tangan Premium" class="img-fluid">
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+            <div class="promo-card card-2">
+              <div class="promo-content">
+                <p class="small-text">Dekorasi Rumah</p>
+                <h3 class="promo-title">Desain Ikonik & Nyaman</h3>
+                <p class="promo-description">Hadirkan kenyamanan di rumah Anda. Temukan furnitur modern dan minimalis
+                  pilihan kami.</p>
+                <a href="category.html?keyword=Furnitur" class="btn-shop">Shop Now</a>
+              </div>
+              <div class="promo-image">
+                <img src="assets/img/product/product-2.webp" alt="Furnitur Kursi Modern" class="img-fluid">
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+            <div class="promo-card card-3">
+              <div class="promo-content">
+                <p class="small-text">Tren Fashion Wanita</p>
+                <h3 class="promo-title">Gaya Musim Ini</h3>
+                <p class="promo-description">Update lemari pakaian Anda dengan atasan, gaun, dan pakaian luar terlaris
+                  kami.</p>
+                <a href="category.html?keyword=Wanita" class="btn-shop">Shop Now</a>
+              </div>
+              <div class="promo-image">
+                <img src="assets/img/product/product-f-1.webp" alt="Fashion Wanita Terbaru" class="img-fluid">
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+            <div class="promo-card card-4">
+              <div class="promo-content">
+                <p class="small-text">Fashion Pria Modern</p>
+                <h3 class="promo-title">Tampil Percaya Diri</h3>
+                <p class="promo-description">Dari pakaian kasual hingga formal, temukan kemeja dan blazer untuk tampil
+                  tajam setiap hari.</p>
+                <a href="category.html?keyword=Pria" class="btn-shop">Shop Now</a>
+              </div>
+              <div class="promo-image">
+                <img src="assets/img/product/product-m-1.webp" alt="Fashion Pria Modern" class="img-fluid">
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Promo Cards Section -->
+
+    <!-- Best Sellers Section -->
+    <section id="best-sellers" class="best-sellers section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Produk Terlaris</h2>
+        <p>Lihat produk-produk paling laris dan favorit pilihan pelanggan kami.</p>
+      </div>
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+            <div class="product-card">
+              <div class="product-image">
+                <a href="product-details.html?id=31">
+                  <img src="assets/img/product/product-1.webp" class="img-fluid default-image" alt="Tas Tangan Premium"
+                    loading="lazy">
+                  <img src="assets/img/product/product-1-variant.webp" class="img-fluid hover-image"
+                    alt="Tas Tangan Premium hover" loading="lazy">
+                </a>
+                <div class="product-tags">
+                  <span class="badge bg-accent">Baru</span>
+                </div>
+              </div>
+
+              <div class="product-info">
+                <h3 class="product-title">
+                  <a href="product-details.html?id=31">Tas Tangan Premium</a>
+                </h3>
+                <div class="product-price">
+                  <span class="current-price">Rp 1.299.000</span>
+                </div>
+                <div class="product-rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-half"></i>
+                  <span class="rating-count">(85)</span>
+                </div>
+                <a href="product-details.html?id=31" class="btn btn-add-to-cart">
+                  <i class="bi bi-bag-plus me-2"></i>Detail Barang
+                </a>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="150">
+            <div class="product-card">
+              <div class="product-image">
+                <a href="product-details.html?id=32">
+                  <img src="assets/img/product/product-4.webp" class="img-fluid default-image" alt="Jaket Hoodie Pria"
+                    loading="lazy">
+                  <img src="assets/img/product/product-4-variant.webp" class="img-fluid hover-image"
+                    alt="Jaket Hoodie Pria hover" loading="lazy">
+                </a>
+                <div class="product-tags">
+                  <span class="badge bg-sale">Diskon</span>
+                </div>
+              </div>
+
+              <div class="product-info">
+                <h3 class="product-title">
+                  <a href="product-details.html?id=32">Jaket Hoodie Pria Kasual</a>
+                </h3>
+                <div class="product-price">
+                  <span class="current-price">Rp 899.000</span>
+                  <span class="original-price">Rp 1.100.000</span>
+                </div>
+                <div class="product-rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star"></i>
+                  <span class="rating-count">(45)</span>
+                </div>
+                <a href="product-details.html?id=32" class="btn btn-add-to-cart">
+                  <i class="bi bi-bag-plus me-2"></i>Detail Barang
+                </a>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+            <div class="product-card">
+              <div class="product-image">
+                <a href="product-details.html?id=33">
+                  <img src="assets/img/product/product-7.webp" class="img-fluid default-image" alt="Kemeja Flanel"
+                    loading="lazy">
+                  <img src="assets/img/product/product-7-variant.webp" class="img-fluid hover-image"
+                    alt="Kemeja Flanel hover" loading="lazy">
+                </a>
+                <div class="product-tags">
+                  <span class="badge bg-primary">Limited</span>
+                </div>
+              </div>
+
+              <div class="product-info">
+                <h3 class="product-title">
+                  <a href="product-details.html?id=33">Kemeja Flanel Kotak-Kotak</a>
+                </h3>
+                <div class="product-price">
+                  <span class="current-price">Rp 1.550.000</span>
+                </div>
+                <div class="product-rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <span class="rating-count">(102)</span>
+                </div>
+                <a href="product-details.html?id=33" class="btn btn-add-to-cart">
+                  <i class="bi bi-bag-plus me-2"></i>Detail Barang
+                </a>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="250">
+            <div class="product-card">
+              <div class="product-image">
+                <a href="product-details.html?id=34">
+                  <img src="assets/img/product/product-12.webp" class="img-fluid default-image" alt="Sepatu Lari Pria"
+                    loading="lazy">
+                  <img src="assets/img/product/product-12-variant.webp" class="img-fluid hover-image"
+                    alt="Sepatu Lari Pria hover" loading="lazy">
+                </a>
+                <div class="product-tags">
+                  <span class="badge bg-dark">Flash Sale</span>
+                </div>
+              </div>
+
+              <div class="product-info">
+                <h3 class="product-title">
+                  <a href="product-details.html?id=34">Sepatu Lari Pria</a>
+                </h3>
+                <div class="product-price">
+                  <span class="current-price">Rp 9.750.000</span>
+                </div>
+                <div class="product-rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star"></i>
+                  <i class="bi bi-star"></i>
+                  <span class="rating-count">(32)</span>
+                </div>
+                <a href="product-details.html?id=34" class="btn btn-add-to-cart">
+                  <i class="bi bi-bag-plus me-2"></i>Detail Barang
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+    <section id="product-list" class="product-list section">
+
+      <div class="container isotope-layout" data-aos="fade-up" data-aos-delay="100" data-default-filter="*"
+        data-layout="masonry" data-sort="original-order">
+
+        <div class="row">
+          <div class="col-12">
+            <div class="product-filters isotope-filters mb-5 d-flex justify-content-center" data-aos="fade-up">
+              <ul class="d-flex flex-wrap gap-2 list-unstyled">
+                <li class="filter-active" data-filter="*">Semua Kategori</li>
+                <li data-filter=".filter-clothing">Pakaian & Fashion</li>
+                <li data-filter=".filter-accessories">Aksesoris</li>
+                <li data-filter=".filter-homegoods">Perabotan Rumah</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="row product-container isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+          <!-- Item 1 -->
+          <div class="col-md-6 col-lg-3 product-item isotope-item filter-homegoods">
+            <div class="product-card">
+              <div class="product-image">
+                <span class="badge">Diskon</span>
+                <a href="product-details.html?id=35">
+                  <img src="assets/img/product/product-11.webp" alt="Lampu Meja" class="img-fluid main-img">
+                  <img src="assets/img/product/product-11-variant.webp" alt="Lampu Meja Hover"
+                    class="img-fluid hover-img">
+                </a>
+                <div class="product-overlay">
+                  <a href="product-details.html?id=35" class="btn-cart">
+                    <i class="bi bi-cart-plus"></i> Tambah ke Keranjang
+                  </a>
+                </div>
+              </div>
+
+              <div class="product-info">
+                <h5 class="product-title">
+                  <a href="product-details.html?id=35">Lampu Meja Dekorasi Minimalis</a>
+                </h5>
+
+                <div class="product-price">
+                  <span class="current-price">Rp 225.000</span>
+                </div>
+
+                <div class="product-rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star"></i>
+                  <span>(18 Rating)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="col-md-6 col-lg-3 product-item isotope-item filter-accessories">
+            <div class="product-card">
+              <div class="product-image">
+                <a href="product-details.html?id=36">
+                  <img src="assets/img/product/product-9.webp" alt="Tote Bag" class="img-fluid main-img">
+                  <img src="assets/img/product/product-9-variant.webp" alt="Tote Bag Hover" class="img-fluid hover-img">
+                </a>
+
+                <div class="product-overlay">
+                  <a href="product-details.html?id=36" class="btn-cart">
+                    <i class="bi bi-cart-plus"></i> Tambah ke Keranjang
+                  </a>
+                </div>
+              </div>
+
+              <div class="product-info">
+                <h5 class="product-title">
+                  <a href="product-details.html?id=36">Tote Bag Kanvas Hitam Putih</a>
+                </h5>
+
+                <div class="product-price">
+                  <span class="current-price">Rp 185.000</span>
+                </div>
+
+                <div class="product-rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-half"></i>
+                  <span>(15 Rating)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="col-md-6 col-lg-3 product-item isotope-item filter-accessories">
+            <div class="product-card">
+              <div class="product-image">
+                <span class="badge">Terbaru</span>
+                <a href="product-details.html?id=37">
+                  <img src="assets/img/product/product-3.webp" alt="Kacamata" class="img-fluid main-img">
+                  <img src="assets/img/product/product-3-variant.webp" alt="Kacamata Hover" class="img-fluid hover-img">
+                </a>
+                <div class="product-overlay">
+                  <a href="product-details.html?id=37" class="btn-cart">
+                    <i class="bi bi-cart-plus"></i> Tambah ke Keranjang
+                  </a>
+                </div>
+              </div>
+              <div class="product-info">
+                <h5 class="product-title"><a href="product-details.html?id=37">Kacamata Gaya Vintage</a></h5>
+                <div class="product-price">
+                  <span class="current-price">Rp 150.000</span>
+                </div>
+                <div class="product-rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star"></i>
+                  <i class="bi bi-star"></i>
+                  <span>(7 Rating)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="col-md-6 col-lg-3 product-item isotope-item filter-clothing">
+            <div class="product-card">
+              <div class="product-image">
+                <a href="product-details.html?id=38">
+                  <img src="assets/img/product/product-4.webp" alt="Hoodie" class="img-fluid main-img">
+                  <img src="assets/img/product/product-4-variant.webp" alt="Hoodie Hover" class="img-fluid hover-img">
+                </a>
+                <div class="product-overlay">
+                  <a href="product-details.html?id=38" class="btn-cart">
+                    <i class="bi bi-cart-plus"></i> Tambah ke Keranjang
+                  </a>
+                </div>
+              </div>
+              <div class="product-info">
+                <h5 class="product-title"><a href="product-details.html?id=38">Jaket Hoodie Pria Kasual</a></h5>
+                <div class="product-price">
+                  <span class="current-price">Rp 299.000</span>
+                  <span class="old-price">Rp 350.000</span>
+                </div>
+                <div class="product-rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <span>(32 Rating)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="col-md-6 col-lg-3 product-item isotope-item filter-homegoods">
+            <div class="product-card">
+              <div class="product-image">
+                <span class="badge">Diskon</span>
+                <a href="product-details.html?id=39">
+                  <img src="assets/img/product/product-5.webp" alt="Peralatan Dapur" class="img-fluid main-img">
+                  <img src="assets/img/product/product-5-variant.webp" alt="Peralatan Dapur Hover"
+                    class="img-fluid hover-img">
+                </a>
+                <div class="product-overlay">
+                  <a href="product-details.html?id=39" class="btn-cart">
+                    <i class="bi bi-cart-plus"></i> Tambah ke Keranjang
+                  </a>
+                </div>
+              </div>
+              <div class="product-info">
+                <h5 class="product-title"><a href="product-details.html?id=39">Set Pisau Dapur Serbaguna</a></h5>
+                <div class="product-price">
+                  <span class="current-price">Rp 199.000</span>
+                  <span class="old-price">Rp 250.000</span>
+                </div>
+                <div class="product-rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-half"></i>
+                  <i class="bi bi-star"></i>
+                  <span>(15 Rating)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 6 -->
+          <div class="col-md-6 col-lg-3 product-item isotope-item filter-accessories">
+            <div class="product-card">
+              <div class="product-image">
+                <a href="product-details.html?id=40">
+                  <img src="assets/img/product/product-6.webp" alt="Ransel Laptop" class="img-fluid main-img">
+                  <img src="assets/img/product/product-6-variant.webp" alt="Ransel Laptop Hover"
+                    class="img-fluid hover-img">
+                </a>
+                <div class="product-overlay">
+                  <a href="product-details.html?id=40" class="btn-cart">
+                    <i class="bi bi-cart-plus"></i> Tambah ke Keranjang
+                  </a>
+                </div>
+              </div>
+              <div class="product-info">
+                <h5 class="product-title"><a href="product-details.html?id=40">Ransel (Backpack) Laptop</a></h5>
+                <div class="product-price">
+                  <span class="current-price">Rp 85.000</span>
+                </div>
+                <div class="product-rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star"></i>
+                  <span>(21 Rating)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 7 -->
+          <div class="col-md-6 col-lg-3 product-item isotope-item filter-clothing">
+            <div class="product-card">
+              <div class="product-image">
+                <span class="badge">Terbaru</span>
+                <a href="product-details.html?id=41">
+                  <img src="assets/img/product/product-7.webp" alt="Jaket Denim" class="img-fluid main-img">
+                  <img src="assets/img/product/product-7-variant.webp" alt="Jaket Denim Hover"
+                    class="img-fluid hover-img">
+                </a>
+                <div class="product-overlay">
+                  <a href="product-details.html?id=41" class="btn-cart">
+                    <i class="bi bi-cart-plus"></i> Tambah ke Keranjang
+                  </a>
+                </div>
+              </div>
+              <div class="product-info">
+                <h5 class="product-title"><a href="product-details.html?id=41">Jaket Denim Wanita</a></h5>
+                <div class="product-price">
+                  <span class="current-price">Rp 120.000</span>
+                </div>
+                <div class="product-rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-half"></i>
+                  <i class="bi bi-star"></i>
+                  <span>(11 Rating)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 8 -->
+          <div class="col-md-6 col-lg-3 product-item isotope-item filter-homegoods">
+            <div class="product-card">
+              <div class="product-image">
+                <a href="product-details.html?id=42">
+                  <img src="assets/img/product/product-8.webp" alt="Pajangan" class="img-fluid main-img">
+                  <img src="assets/img/product/product-8-variant.webp" alt="Pajangan Hover" class="img-fluid hover-img">
+                </a>
+                <div class="product-overlay">
+                  <a href="product-details.html?id=42" class="btn-cart">
+                    <i class="bi bi-cart-plus"></i> Tambah ke Keranjang
+                  </a>
+                </div>
+              </div>
+              <div class="product-info">
+                <h5 class="product-title"><a href="product-details.html?id=42">Vas Bunga Keramik Estetik</a></h5>
+                <div class="product-price">
+                  <span class="current-price">Rp 99.000</span>
+                </div>
+                <div class="product-rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <span>(29 Rating)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="text-center mt-5" data-aos="fade-up">
+          <a href="category.html" class="view-all-btn">Lihat Semua Produk <i class="bi bi-arrow-right"></i></a>
+        </div>
+
+      </div>
+
+    </section><!-- /Product List Section -->
+
+  </main>
+
+  <footer id="footer" class="footer">
+    <div class="footer-newsletter">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center">
+            <h2>Bergabung Jadi Member</h2>
+            <p>Dapatkan penawaran spesial, hadiah gratis, dan promo eksklusif hanya untuk member kami.</p>
+
+            <form onsubmit="sendToWhatsApp(event)" class="php-email-form">
+              <div class="newsletter-form d-flex">
+                <input type="email" id="email" name="email" placeholder="Masukkan alamat email Anda" required>
+                <button type="submit">Gabung Sekarang</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function sendToWhatsApp(event) {
+        event.preventDefault(); // mencegah reload halaman
+        const email = document.getElementById('email').value;
+        const phoneNumber = '+62895639068080';
+        const message = `Halo, saya ingin bergabung menjadi member dengan email: ${email}`;
+        const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+        window.open(url, '_blank');
+      }
+    </script>
+
+    <div class="footer-main">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-3 col-md-6 col-sm-12">
+            <div class="footer-widget footer-about">
+              <a href="index.html" class="logo">
+                <span class="sitename">eStore</span>
+              </a>
+              <p>Toko kami menyediakan produk kualitas terbaik dengan harga terjangkau. Temukan semua kebutuhan fashion
+                dan gaya hidup Anda di sini.</p>
+              <div class="footer-contact mt-4">
+                <div class="contact-item">
+                  <i class="bi bi-geo-alt"></i>
+                  <span>Jl. Merdeka No. 123, Jakarta, Indonesia</span>
+                </div>
+                <div class="contact-item">
+                  <i class="bi bi-telephone"></i>
+                  <span>+62 812 3456 7890</span>
+                </div>
+                <div class="contact-item">
+                  <i class="bi bi-envelope"></i>
+                  <span>info@tokoanda.com</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6 col-sm-6">
+            <div class="footer-widget">
+              <h4>Belanja</h4>
+              <ul class="footer-links">
+                <li><a href="category.html">Produk Terbaru</a></li>
+                <li><a href="category.html">Produk Terlaris</a></li>
+                <li><a href="category.html">Pakaian Wanita</a></li>
+                <li><a href="category.html">Pakaian Pria</a></li>
+                <li><a href="category.html">Aksesoris</a></li>
+                <li><a href="category.html">Diskon & Promo</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6 col-sm-6">
+            <div class="footer-widget">
+              <h4>Bantuan</h4>
+              <ul class="footer-links">
+                <li><a href="faq.html">Pusat Bantuan (FAQ)</a></li>
+                <li><a href="#">Lacak Pesanan</a></li>
+                <li><a href="shiping-info.html">Info Pengiriman</a></li>
+                <li><a href="return-policy.html">Pengembalian & Penukaran</a></li>
+                <li><a href="privacy.html">Kebijakan Privasi</a></li>
+                <li><a href="contact.html">Hubungi Kami</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6 col-sm-6">
+            <div class="footer-widget">
+              <h4>Perusahaan</h4>
+              <ul class="footer-links">
+                <li><a href="about.html">Tentang Kami</a></li>
+                <li><a href="about.html#careers">Karier</a></li>
+                <li><a href="blog.html">Blog & Media</a></li>
+                <li><a href="#">Program Afiliasi</a></li>
+                <li><a href="tos.html">Syarat & Ketentuan</a></li>
+                <li><a href="about.html#investors">Investor</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 col-sm-6">
+            <div class="footer-widget">
+              <h4>Unduh Aplikasi Kami</h4>
+              <p>Belanja lebih mudah dengan aplikasi mobile kami</p>
+              <div class="app-buttons">
+                <a href="#" class="app-btn">
+                  <i class="bi bi-apple"></i>
+                  <span>App Store</span>
+                </a>
+                <a href="#" class="app-btn">
+                  <i class="bi bi-google-play"></i>
+                  <span>Google Play</span>
+                </a>
+              </div>
+              <div class="social-links mt-4">
+                <h5>Ikuti Kami</h5>
+                <div class="social-icons">
+                  <a href="404.html" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                  <a href="404.html" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                  <a href="404.html" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                  <a href="404.html" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+                  <a href="404.html" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+                  <a href="404.html" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+
+        <div class="payment-methods d-flex align-items-center justify-content-center">
+          <span>We Accept:</span>
+          <div class="payment-icons">
+            <i class="bi bi-credit-card" aria-label="Credit Card"></i>
+            <i class="bi bi-paypal" aria-label="PayPal"></i>
+            <i class="bi bi-apple" aria-label="Apple Pay"></i>
+            <i class="bi bi-google" aria-label="Google Pay"></i>
+            <i class="bi bi-shop" aria-label="Shop Pay"></i>
+            <i class="bi bi-cash" aria-label="Cash on Delivery"></i>
+          </div>
+        </div>
+
+        <div class="legal-links">
+          <a href="tos.html">Terms of Service</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="tos.html">Cookies Settings</a>
+        </div>
+
+        <div class="copyright text-center">
+          <p>© <span>Copyright</span> <strong class="sitename">eStore</strong>. All Rights Reserved.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/drift-zoom/Drift.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

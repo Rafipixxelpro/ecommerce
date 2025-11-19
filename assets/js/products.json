@@ -1,0 +1,1404 @@
+[
+  {
+    "id": 1,
+    "name": "Sneakers Putih Casual",
+    "category": "sepatu",
+    "price": 850000,
+    "image": "assets/img/product/Sneakers Putih Casual.jpg",
+    "badge": "Best Seller",
+    "rating": 4.7,
+    "galleryImages": [
+      "assets/img/product/Sneakers Putih Casual.jpg",
+      "assets/img/product/sneakers-putih-2.jpg",
+      "assets/img/product/sneakers-putih-3.jpg",
+      "assets/img/product/sneakers-putih-4.jpg",
+      "assets/img/product/sneakers-putih-5.jpg"
+    ],
+    "shortDescription": "Sneakers putih casual bahan kulit sintetis premium. Nyaman dipakai sehari-hari, desain minimalis dan modern.",
+    "longDescription": "Sneakers ini dirancang untuk kenyamanan maksimal dengan desain yang abadi. Menggunakan material P.U. Leather berkualitas, membuatnya tahan lama dan mudah dibersihkan. Cocok dipadukan dengan gaya kasual apapun.",
+    "features": [
+      "Bahan P.U. Leather Premium",
+      "Outsole Karet Anti-slip",
+      "Insole empuk dan nyaman",
+      "Desain minimalis dan modern"
+    ],
+    "inTheBox": [
+      "Sepasang Sneakers Putih Casual",
+      "Tali sepatu ekstra (putih)",
+      "Box Sepatu Eksklusif"
+    ],
+    "specifications": [
+      { "label": "Bahan Utama", "value": "Kulit Sintetis PU Kualitas Tinggi" },
+      { "label": "Bahan Outsole", "value": "Karet Murni (Rubber)" },
+      { "label": "Warna Tersedia", "value": "Putih, Hitam" },
+      { "label": "Berat", "value": "0.8 Kg" }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Sneakers Canvas High",
+    "category": "sepatu",
+    "price": 450000,
+    "image": "assets/img/product/Sneakers Canvas High.jpg",
+    "badge": "Hot",
+    "rating": 4.5,
+    "galleryImages": [
+      "assets/img/product/Sneakers Canvas High.jpg",
+      "assets/img/product/Sneakers Canvas High-2.jpg",
+      "assets/img/product/Sneakers Canvas High-3.jpg",
+      "assets/img/product/Sneakers Canvas High-4.jpg",
+      "assets/img/product/Sneakers Canvas High-5.jpg"
+    ],
+    "shortDescription": "Sneakers high-top klasik dengan bahan kanvas yang kuat dan sol karet yang fleksibel.",
+    "longDescription": "Gaya klasik yang tidak pernah mati. Sneakers kanvas high-top ini memberikan kenyamanan dan durabilitas untuk aktivitas harian Anda. Desain ikonik yang mudah dipadukan dengan berbagai outfit.",
+    "features": [
+      "Bahan Kanvas 12oz tebal",
+      "Model High-top klasik",
+      "Sol karet vulkanisir",
+      "Lubang ventilasi di bagian samping"
+    ],
+    "inTheBox": [
+      "Sepasang Sneakers Canvas High",
+      "Box Sepatu"
+    ],
+    "specifications": [
+      { "label": "Bahan Utama", "value": "Kanvas 12oz" },
+      { "label": "Bahan Outsole", "value": "Karet Vulkanisir" },
+      { "label": "Warna Tersedia", "value": "Hitam, Putih, Merah" },
+      { "label": "Berat", "value": "0.9 Kg" }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Sepatu Lari Nike Keren",
+    "category": "sepatu",
+    "price": 2000000,
+    "image": "assets/img/product/Sepatu Lari Nike Keren.jpg",
+    "badge": "New",
+    "rating": 4.8,
+    "galleryImages": [
+      "assets/img/product/Sepatu Lari Nike Keren.jpg",
+      "assets/img/product/Sepatu Lari Nike Keren-2.jpg",
+      "assets/img/product/Sepatu Lari Nike Keren-3.jpg",
+      "assets/img/product/Sepatu Lari Nike Keren-4.jpg",
+      "assets/img/product/Sepatu Lari Nike Keren-5.jpg"
+    ],
+    "shortDescription": "Sepatu lari berperforma tinggi dengan teknologi terbaru untuk kenyamanan dan kecepatan.",
+    "longDescription": "Didesain untuk pelari profesional, sepatu ini memberikan bantalan responsif dan cengkeraman yang kuat di berbagai medan. Bahan mesh bagian atas membuatnya sangat ringan dan sejuk.",
+    "features": [
+      "Teknologi bantalan terbaru",
+      "Bahan upper mesh ringan",
+      "Outsole High-Traction",
+      "Desain aerodinamis"
+    ],
+    "inTheBox": [
+      "Sepasang Sepatu Lari Nike Keren",
+      "Box Sepatu"
+    ],
+    "specifications": [
+      { "label": "Bahan Utama", "value": "Flyknit Mesh" },
+      { "label": "Bahan Outsole", "value": "React Foam & Rubber" },
+      { "label": "Tipe", "value": "Running" },
+      { "label": "Berat", "value": "0.5 Kg" }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Sepatu Lari Sport Lightweight",
+    "category": "sepatu",
+    "price": 650000,
+    "image": "assets/img/product/Sepatu Lari Sport Lightweight.jpg",
+    "badge": "",
+    "rating": 4.3,
+    "galleryImages": [
+      "assets/img/product/Sepatu Lari Sport Lightweight.jpg",
+      "assets/img/product/Sepatu Lari Sport Lightweight-2.jpg",
+      "assets/img/product/Sepatu Lari Sport Lightweight-3.jpg",
+      "assets/img/product/Sepatu Lari Sport Lightweight-4.jpg",
+      "assets/img/product/Sepatu Lari Sport Lightweight-5.jpg"
+    ],
+    "shortDescription": "Sepatu lari super ringan untuk latihan harian Anda. Nyaman dan fleksibel.",
+    "longDescription": "Sangat cocok untuk jogging atau gym, sepatu ini menawarkan fleksibilitas tanpa mengorbankan dukungan. Desainnya yang simpel membuatnya cocok untuk gaya athleisure.",
+    "features": [
+      "Sangat ringan",
+      "Sol fleksibel",
+      "Bahan breathable",
+      "Desain kasual sporty"
+    ],
+    "inTheBox": [
+      "Sepasang Sepatu Lari Sport Lightweight",
+      "Box Sepatu"
+    ],
+    "specifications": [
+      { "label": "Bahan Utama", "value": "Polyester Mesh" },
+      { "label": "Bahan Outsole", "value": "EVA Foam" },
+      { "label": "Tipe", "value": "Training/Jogging" },
+      { "label": "Berat", "value": "0.4 Kg" }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Sepatu Formal Oxford Black",
+    "category": "sepatu",
+    "price": 1200000,
+    "image": "assets/img/product/Sepatu Formal Oxford Black.jpg",
+    "badge": "Premium",
+    "rating": 4.9,
+    "galleryImages": [
+      "assets/img/product/Sepatu Formal Oxford Black.jpg",
+      "assets/img/product/Sepatu Formal Oxford Black-2.jpg",
+      "assets/img/product/Sepatu Formal Oxford Black-3.jpg",
+      "assets/img/product/Sepatu Formal Oxford Black-4.jpg",
+      "assets/img/product/Sepatu Formal Oxford Black-5.jpg"
+    ],
+    "shortDescription": "Sepatu formal pria model Oxford klasik dengan bahan kulit asli. Sempurna untuk acara resmi atau kerja.",
+    "longDescription": "Tampil elegan dan profesional dengan sepatu Oxford hitam ini. Dibuat dari kulit sapi asli berkualitas, memberikan kesan mewah dan durabilitas tinggi. Sol yang kokoh dan nyaman dipakai seharian.",
+    "features": [
+      "Bahan 100% Kulit Sapi Asli",
+      "Model Oxford klasik",
+      "Sol dalam empuk",
+      "Finishing mengkilap (Glossy)"
+    ],
+    "inTheBox": [
+      "Sepasang Sepatu Formal Oxford Black",
+      "Sarung Sepatu (Dust Bag)",
+      "Box Sepatu Premium"
+    ],
+    "specifications": [
+      { "label": "Bahan Utama", "value": "Kulit Sapi Asli" },
+      { "label": "Bahan Outsole", "value": "Karet/Fiber" },
+      { "label": "Tipe", "value": "Formal/Pantofel" },
+      { "label": "Warna", "value": "Hitam" }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Sepatu Formal Pantofel Kulit",
+    "category": "sepatu",
+    "price": 950000,
+    "image": "assets/img/product/Sepatu Formal Pantofel Kulit.jpg",
+    "badge": "",
+    "rating": 4.6,
+    "galleryImages": [
+      "assets/img/product/Sepatu Formal Pantofel Kulit.jpg",
+      "assets/img/product/Sepatu Formal Pantofel Kulit-2.jpg",
+      "assets/img/product/Sepatu Formal Pantofel Kulit-3.jpg",
+      "assets/img/product/Sepatu Formal Pantofel Kulit-4.jpg",
+      "assets/img/product/Sepatu Formal Pantofel Kulit-5.jpg"
+    ],
+    "shortDescription": "Sepatu pantofel pria bahan kulit dengan desain slip-on yang praktis dan elegan.",
+    "longDescription": "Untuk tampilan kerja yang rapi dan cepat, sepatu pantofel slip-on ini adalah pilihan ideal. Bahan kulit berkualitas membuatnya awet dan mudah dirawat.",
+    "features": [
+      "Bahan Kulit Berkualitas",
+      "Model Slip-on praktis",
+      "Nyaman dipakai",
+      "Cocok untuk kerja harian"
+    ],
+    "inTheBox": [
+      "Sepasang Sepatu Formal Pantofel Kulit",
+      "Box Sepatu"
+    ],
+    "specifications": [
+      { "label": "Bahan Utama", "value": "Kulit Sintetis/Asli (tergantung varian)" },
+      { "label": "Tipe", "value": "Slip-on Pantofel" },
+      { "label": "Warna", "value": "Hitam, Cokelat Tua" }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Sepatu Boots Kulit Coklat",
+    "category": "sepatu",
+    "price": 1800000,
+    "image": "assets/img/product/Sepatu Boots Kulit Coklat.jpg",
+    "badge": "Limited",
+    "rating": 5,
+    "galleryImages": [
+      "assets/img/product/Sepatu Boots Kulit Coklat.jpg",
+      "assets/img/product/Sepatu Boots Kulit Coklat-2.jpg",
+      "assets/img/product/Sepatu Boots Kulit Coklat-3.jpg",
+      "assets/img/product/Sepatu Boots Kulit Coklat-4.jpg",
+      "assets/img/product/Sepatu Boots Kulit Coklat-5.jpg"
+    ],
+    "shortDescription": "Sepatu boots pria model klasik dengan bahan kulit asli. Tahan lama, gagah, dan stylish.",
+    "longDescription": "Sepatu boots ini dirancang untuk petualangan dan gaya. Dibuat dengan konstruksi yang kokoh dan bahan kulit premium, memberikan perlindungan dan tampilan maskulin.",
+    "features": [
+      "Bahan 100% Kulit Sapi Asli",
+      "Konstruksi jahitan kuat",
+      "Sol karet anti-slip",
+      "Desain klasik 'work boots'"
+    ],
+    "inTheBox": [
+      "Sepasang Sepatu Boots Kulit Coklat",
+      "Box Sepatu"
+    ],
+    "specifications": [
+      { "label": "Bahan Utama", "value": "Kulit Sapi Asli (Full Grain)" },
+      { "label": "Bahan Outsole", "value": "Karet" },
+      { "label": "Tipe", "value": "Lace-up Boots" },
+      { "label": "Warna", "value": "Cokelat Tua" }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Sepatu Boots Hiking Outdoor",
+    "category": "sepatu",
+    "price": 1500000,
+    "image": "assets/img/product/Sepatu Boots Hiking Outdoor.jpg",
+    "badge": "Tough",
+    "rating": 4.7,
+    "galleryImages": [
+      "assets/img/product/Sepatu Boots Hiking Outdoor.jpg",
+      "assets/img/product/Sepatu Boots Hiking Outdoor-2.jpg",
+      "assets/img/product/Sepatu Boots Hiking Outdoor-3.jpg",
+      "assets/img/product/Sepatu Boots Hiking Outdoor-4.jpg",
+      "assets/img/product/Sepatu Boots Hiking Outdoor-5.jpg"
+    ],
+    "shortDescription": "Sepatu boots tahan banting untuk hiking dan aktivitas outdoor. Tahan air dan sol anti-licin.",
+    "longDescription": "Siap untuk mendaki gunung atau menjelajah alam, sepatu boots ini memberikan perlindungan maksimal. Fitur waterproof menjaga kaki tetap kering dan sol bergerigi memberikan cengkeraman terbaik.",
+    "features": [
+      "Waterproof (Tahan Air)",
+      "Bahan upper kuat (Cordura/Kulit)",
+      "Sol bergerigi (High-Grip)",
+      "Perlindungan mata kaki (Mid-cut)"
+    ],
+    "inTheBox": [
+      "Sepasang Sepatu Boots Hiking Outdoor",
+      "Box Sepatu"
+    ],
+    "specifications": [
+      { "label": "Bahan Utama", "value": "Kulit Sintetis & Cordura" },
+      { "label": "Fitur", "value": "Waterproof" },
+      { "label": "Tipe", "value": "Hiking/Outdoor" },
+      { "label": "Berat", "value": "1.2 Kg" }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Tas Ransel Petualang",
+    "category": "tas",
+    "price": 500000,
+    "image": "assets/img/product/Tas Ransel Petualang.jpg",
+    "badge": "-20%",
+    "rating": 4.5,
+    "galleryImages": [
+      "assets/img/product/Tas Ransel Petualang.jpg",
+      "assets/img/product/tas-ransel-2.jpg",
+      "assets/img/product/tas-ransel-3.jpg",
+      "assets/img/product/tas-ransel-4.jpg",
+      "assets/img/product/tas-ransel-5.jpg"
+    ],
+    "shortDescription": "Tas ransel premium dengan bahan kuat, dirancang untuk kenyamanan dan gaya. Cocok untuk kerja, kuliah, atau perjalanan singkat.",
+    "longDescription": "Tas Ransel Petualang dirancang dengan fokus pada ketahanan dan penampilan profesional. Material kanvas yang kuat menjamin tas tahan lama untuk penggunaan sehari-hari, sementara desain ergonomis memberikan kenyamanan maksimal.",
+    "features": [
+      "Bahan kanvas premium, tahan air ringan",
+      "Kompartemen laptop 15.6 inci yang empuk",
+      "Sistem penguncian anti-maling yang aman",
+      "Tali bahu yang dapat disesuaikan"
+    ],
+    "inTheBox": [
+      "Tas Ransel Petualang",
+      "Kabel USB *Charging Port* Internal",
+      "Sarung Tas Pelindung Debu"
+    ],
+    "specifications": [
+      { "label": "Bahan Utama", "value": "Kanvas Heavy Duty" },
+      { "label": "Kapasitas", "value": "Sekitar 25 Liter" },
+      { "label": "Dimensi (P x L x T)", "value": "30 cm x 15 cm x 45 cm" },
+      { "label": "Maks. Ukuran Laptop", "value": "15.6 inci" },
+      { "label": "Berat Kosong", "value": "1.1 Kg" }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Tas Ransel Laptop Waterproof",
+    "category": "tas",
+    "price": 350000,
+    "image": "assets/img/product/Tas Ransel Laptop Waterproof.jpg",
+    "badge": "",
+    "rating": 4.2,
+    "galleryImages": [
+      "assets/img/product/Tas Ransel Laptop Waterproof.jpg",
+      "assets/img/product/Tas Ransel Laptop Waterproof-2.jpg",
+      "assets/img/product/Tas Ransel Laptop Waterproof-3.jpg",
+      "assets/img/product/Tas Ransel Laptop Waterproof-4.jpg",
+      "assets/img/product/Tas Ransel Laptop Waterproof-5.jpg"
+    ],
+    "shortDescription": "Tas ransel anti-air yang aman untuk membawa laptop 14 inci dan barang-barang penting lainnya.",
+    "longDescription": "Lindungi gadget Anda dari hujan dengan tas ransel waterproof ini. Dilengkapi dengan kompartemen laptop yang empuk dan banyak kantong organisasi untuk kebutuhan sehari-hari.",
+    "features": [
+      "Bahan Tahan Air (Waterproof)",
+      "Slot Laptop 14 inci (padded)",
+      "Bantalan punggung ergonomis",
+      "Ritsleting tersembunyi"
+    ],
+    "inTheBox": [
+      "Tas Ransel Laptop Waterproof"
+    ],
+    "specifications": [
+      { "label": "Bahan Utama", "value": "Polyester Coated PVC" },
+      { "label": "Kapasitas", "value": "20 Liter" },
+      { "label": "Dimensi", "value": "28 cm x 12 cm x 43 cm" },
+      { "label": "Berat", "value": "0.7 Kg" }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Tas Selempang Kulit Pria",
+    "category": "tas",
+    "price": 250000,
+    "image": "assets/img/product/Tas Selempang Kulit Pria.jpg",
+    "badge": "Hot",
+    "rating": 4,
+    "galleryImages": [
+      "assets/img/product/Tas Selempang Kulit Pria.jpg",
+      "assets/img/product/Tas Selempang Kulit Pria-2.jpg",
+      "assets/img/product/Tas Selempang Kulit Pria-3.jpg",
+      "assets/img/product/Tas Selempang Kulit Pria-4.jpg",
+      "assets/img/product/Tas Selempang Kulit Pria-5.jpg"
+    ],
+    "shortDescription": "Tas selempang (sling bag) pria bahan kulit sintetis premium. Desain ramping dan maskulin.",
+    "longDescription": "Tas selempang ini cocok untuk membawa barang-barang esensial seperti dompet, handphone, dan powerbank. Desain yang simpel dan elegan, terbuat dari bahan PU Leather berkualitas.",
+    "features": [
+      "Bahan Kulit Sintetis (PU Leather)",
+      "Desain ramping (slim)",
+      "Banyak kantong kecil",
+      "Tali yang bisa diatur"
+    ],
+    "inTheBox": [
+      "Tas Selempang Kulit Pria"
+    ],
+    "specifications": [
+      { "label": "Bahan Utama", "value": "PU Leather" },
+      { "label": "Tipe", "value": "Sling Bag" },
+      { "label": "Warna", "value": "Hitam, Cokelat" }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Tas Selempang Kanvas Mini",
+    "category": "tas",
+    "price": 150000,
+    "image": "assets/img/product/Tas Selempang Kanvas Mini.jpg",
+    "badge": "Sale",
+    "rating": 3.8,
+    "galleryImages": [
+      "assets/img/product/Tas Selempang Kanvas Mini.jpg",
+      "assets/img/product/Tas Selempang Kanvas Mini-2.jpg",
+      "assets/img/product/Tas Selempang Kanvas Mini-3.jpg",
+      "assets/img/product/Tas Selempang Kanvas Mini-4.jpg",
+      "assets/img/product/Tas Selempang Kanvas Mini-5.jpg"
+    ],
+    "shortDescription": "Tas selempang kecil bahan kanvas, cocok untuk gaya santai dan membawa barang seperlunya.",
+    "longDescription": "Tas kecil yang praktis untuk hangout. Bahan kanvas yang kuat dan ringan, cukup untuk membawa dompet, kunci, dan handphone.",
+    "features": [
+      "Bahan Kanvas",
+      "Ukuran mini/kecil",
+      "Gaya kasual",
+      "Ringan"
+    ],
+    "inTheBox": [
+      "Tas Selempang Kanvas Mini"
+    ],
+    "specifications": [
+      { "label": "Bahan Utama", "value": "Kanvas" },
+      { "label": "Tipe", "value": "Mini Sling Bag" },
+      { "label": "Warna", "value": "Krem, Hitam, Hijau Army" }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Koper Travel Hardcase 24 Inch",
+    "category": "tas",
+    "price": 1200000,
+    "image": "assets/img/product/Koper Travel Hardcase 24 Inch.jpg",
+    "badge": "Best Seller",
+    "rating": 4.8,
+    "galleryImages": [
+      "assets/img/product/Koper Travel Hardcase 24 Inch.jpg",
+      "assets/img/product/Koper Travel Hardcase 24 Inch-2.jpg",
+      "assets/img/product/Koper Travel Hardcase 24 Inch-3.jpg",
+      "assets/img/product/Koper Travel Hardcase 24 Inch-4.jpg",
+      "assets/img/product/Koper Travel Hardcase 24 Inch-5.jpg"
+    ],
+    "shortDescription": "Koper hardcase ukuran medium (24 inci) dengan 4 roda putar 360 derajat. Bahan kuat dan ringan.",
+    "longDescription": "Koper ini adalah teman perjalanan ideal Anda. Terbuat dari bahan ABS/PC yang tahan banting namun tetap ringan. Dilengkapi kunci TSA dan 4 roda ganda yang senyap.",
+    "features": [
+      "Bahan Hardcase (ABS/PC)",
+      "Ukuran Bagasi 24 Inci",
+      "4 Roda Ganda (Spinner 360°)",
+      "Kunci Kombinasi TSA"
+    ],
+    "inTheBox": [
+      "Koper Travel Hardcase 24 Inch"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Polycarbonate / ABS" },
+      { "label": "Ukuran", "value": "24 Inci (Medium)" },
+      { "label": "Roda", "value": "4 Roda Spinner Ganda" },
+      { "label": "Kunci", "value": "TSA Lock" }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Koper Kabin Roda Putar",
+    "category": "tas",
+    "price": 800000,
+    "image": "assets/img/product/Koper Kabin Roda Putar.jpg",
+    "badge": "New",
+    "rating": 4.4,
+    "galleryImages": [
+      "assets/img/product/Koper Kabin Roda Putar.jpg",
+      "assets/img/product/Koper Kabin Roda Putar-2.jpg",
+      "assets/img/product/Koper Kabin Roda Putar-3.jpg",
+      "assets/img/product/Koper Kabin Roda Putar-4.jpg",
+      "assets/img/product/Koper Kabin Roda Putar-5.jpg"
+    ],
+    "shortDescription": "Koper ukuran kabin (20 inci) yang ringan, cocok untuk perjalanan singkat. Roda putar 360 derajat.",
+    "longDescription": "Bawa koper ini ke dalam kabin pesawat. Ukuran 20 inci yang pas, bahan hardcase ringan, dan roda spinner yang lincah memudahkan pergerakan di bandara.",
+    "features": [
+      "Ukuran Kabin 20 Inci",
+      "Bahan Hardcase Ringan",
+      "4 Roda Spinner 360°",
+      "Kunci Kombinasi"
+    ],
+    "inTheBox": [
+      "Koper Kabin Roda Putar"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "ABS" },
+      { "label": "Ukuran", "value": "20 Inci (Kabin)" },
+      { "label": "Roda", "value": "4 Roda Spinner" },
+      { "label": "Berat", "value": "2.5 Kg" }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Kaos Distro Cotton Combed",
+    "category": "baju",
+    "price": 120000,
+    "image": "assets/img/product/Kaos Distro Cotton Combed.jpg",
+    "badge": "",
+    "rating": 4.1,
+    "galleryImages": [
+      "assets/img/product/Kaos Distro Cotton Combed.jpg",
+      "assets/img/product/Kaos Distro Cotton Combed-2.jpg",
+      "assets/img/product/Kaos Distro Cotton Combed-3.jpg",
+      "assets/img/product/Kaos Distro Cotton Combed-4.jpg",
+      "assets/img/product/Kaos Distro Cotton Combed-5.jpg"
+    ],
+    "shortDescription": "Kaos distro bahan 100% Cotton Combed 30s. Adem, lembut, dan nyaman dengan desain sablon keren.",
+    "longDescription": "Kaos basic yang wajib dimiliki. Dibuat dari 100% katun combed 30s berkualitas tinggi yang adem dan menyerap keringat. Jahitan rapi standar distro dan sablon berkualitas.",
+    "features": [
+      "100% Cotton Combed 30s",
+      "Jahitan Rantai di Pundak",
+      "Sablon Plastisol Tahan Lama",
+      "Bahan adem dan lembut"
+    ],
+    "inTheBox": [
+      "Kaos Distro Cotton Combed"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Cotton Combed 30s" },
+      { "label": "Jenis Sablon", "value": "Plastisol" },
+      { "label": "Model Kerah", "value": "O-Neck" },
+      { "label": "Warna", "value": "Sesuai Gambar" }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Kaos Polos Premium Hitam",
+    "category": "baju",
+    "price": 85000,
+    "image": "assets/img/product/Kaos Polos Premium Hitam.jpg",
+    "badge": "Murah",
+    "rating": 4.3,
+    "galleryImages": [
+      "assets/img/product/Kaos Polos Premium Hitam.jpg",
+      "assets/img/product/Kaos Polos Premium Hitam-2.jpg",
+      "assets/img/product/Kaos Polos Premium Hitam-3.jpg",
+      "assets/img/product/Kaos Polos Premium Hitam-4.jpg",
+      "assets/img/product/Kaos Polos Premium Hitam-5.jpg"
+    ],
+    "shortDescription": "Kaos polos premium bahan cotton combed 24s. Lebih tebal, adem, dan tidak menerawang.",
+    "longDescription": "Kaos polos esensial untuk lemari Anda. Bahan katun 24s yang sedikit lebih tebal namun tetap adem, memberikan kesan rapi dan premium saat dipakai.",
+    "features": [
+      "100% Cotton Combed 24s",
+      "Bahan tebal dan adem",
+      "Jahitan rapi",
+      "Warna hitam pekat"
+    ],
+    "inTheBox": [
+      "Kaos Polos Premium Hitam"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Cotton Combed 24s" },
+      { "label": "Model Kerah", "value": "O-Neck" },
+      { "label": "Warna", "value": "Hitam" }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Kemeja Formal Slim Fit Putih",
+    "category": "baju",
+    "price": 250000,
+    "image": "assets/img/product/Kemeja Formal Slim Fit Putih.jpg",
+    "badge": "Formal",
+    "rating": 4.6,
+    "galleryImages": [
+      "assets/img/product/Kemeja Formal Slim Fit Putih.jpg",
+      "assets/img/product/Kemeja Formal Slim Fit Putih-2.jpg",
+      "assets/img/product/Kemeja Formal Slim Fit Putih-3.jpg",
+      "assets/img/product/Kemeja Formal Slim Fit Putih-4.jpg",
+      "assets/img/product/Kemeja Formal Slim Fit Putih-5.jpg"
+    ],
+    "shortDescription": "Kemeja formal pria lengan panjang warna putih. Potongan slim fit modern, bahan katun nyaman.",
+    "longDescription": "Kemeja putih wajib untuk kerja dan acara formal. Dibuat dengan pola slim fit yang pas di badan, memberikan tampilan rapi dan profesional. Bahan katun premium tidak mudah kusut.",
+    "features": [
+      "Bahan Katun Premium",
+      "Potongan Slim Fit",
+      "Warna Putih Cerah",
+      "Tidak mudah kusut"
+    ],
+    "inTheBox": [
+      "Kemeja Formal Slim Fit Putih"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Katun Poplin" },
+      { "label": "Potongan", "value": "Slim Fit" },
+      { "label": "Lengan", "value": "Panjang" },
+      { "label": "Warna", "value": "Putih" }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Kemeja Formal Lengan Panjang",
+    "category": "baju",
+    "price": 280000,
+    "image": "assets/img/product/Kemeja Formal Lengan Panjang.jpg",
+    "badge": "",
+    "rating": 4.5,
+    "galleryImages": [
+      "assets/img/product/Kemeja Formal Lengan Panjang.jpg",
+      "assets/img/product/Kemeja Formal Lengan Panjang-2.jpg",
+      "assets/img/product/Kemeja Formal Lengan Panjang-3.jpg",
+      "assets/img/product/Kemeja Formal Lengan Panjang-4.jpg",
+      "assets/img/product/Kemeja Formal Lengan Panjang-5.jpg"
+    ],
+    "shortDescription": "Kemeja formal pria lengan panjang dengan bahan berkualitas. Potongan regular fit yang nyaman.",
+    "longDescription": "Kemeja kerja standar dengan potongan regular fit yang memberikan kenyamanan lebih saat bergerak. Bahan berkualitas tinggi yang adem dan awet.",
+    "features": [
+      "Bahan Katun Berkualitas",
+      "Potongan Regular Fit",
+      "Nyaman dipakai seharian",
+      "Tersedia banyak warna"
+    ],
+    "inTheBox": [
+      "Kemeja Formal Lengan Panjang"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Katun" },
+      { "label": "Potongan", "value": "Regular Fit" },
+      { "label": "Lengan", "value": "Panjang" },
+      { "label": "Warna", "value": "Biru Muda, Hitam, Navy, Maroon" }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Jaket Bomber Hitam",
+    "category": "baju",
+    "price": 420000,
+    "image": "assets/img/product/Jaket Bomber Hitam.jpg",
+    "badge": "New",
+    "rating": 4.7,
+    "galleryImages": [
+      "assets/img/product/Jaket Bomber Hitam.jpg",
+      "assets/img/product/Jaket Bomber Hitam-2.jpg",
+      "assets/img/product/Jaket Bomber Hitam-3.jpg",
+      "assets/img/product/Jaket Bomber Hitam-4.jpg",
+      "assets/img/product/Jaket Bomber Hitam-5.jpg"
+    ],
+    "shortDescription": "Jaket bomber pria warna hitam dengan bahan parasut berkualitas. Tahan angin dan air (water repellent).",
+    "longDescription": "Tampil gaya dan fungsional dengan jaket bomber ini. Bahan parasut ringan melindungi dari angin dan gerimis. Desain klasik yang cocok untuk berbagai suasana.",
+    "features": [
+      "Bahan Parasut (Tahan Angin)",
+      "Water Repellent (Tahan Gerimis)",
+      "Desain Bomber Klasik",
+      "Lapisan dalam furing"
+    ],
+    "inTheBox": [
+      "Jaket Bomber Hitam"
+    ],
+    "specifications": [
+      { "label": "Bahan Luar", "value": "Parasut Mayer" },
+      { "label": "Bahan Dalam", "value": "Furing" },
+      { "label": "Warna", "value": "Hitam" }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Jaket Hoodie Fleece Tebal",
+    "category": "baju",
+    "price": 350000,
+    "image": "assets/img/product/Jaket Hoodie Fleece Tebal.jpg",
+    "badge": "Warm",
+    "rating": 4.4,
+    "galleryImages": [
+      "assets/img/product/Jaket Hoodie Fleece Tebal.jpg",
+      "assets/img/product/Jaket Hoodie Fleece Tebal-2.jpg",
+      "assets/img/product/Jaket Hoodie Fleece Tebal-3.jpg",
+      "assets/img/product/Jaket Hoodie Fleece Tebal-4.jpg",
+      "assets/img/product/Jaket Hoodie Fleece Tebal-5.jpg"
+    ],
+    "shortDescription": "Jaket hoodie bahan fleece katun yang tebal dan lembut. Sangat hangat dan nyaman.",
+    "longDescription": "Jaket hoodie tebal ini sempurna untuk cuaca dingin. Bahan fleece katun di bagian dalam sangat lembut di kulit dan memberikan kehangatan maksimal.",
+    "features": [
+      "Bahan Cotton Fleece Tebal",
+      "Bagian dalam lembut (brushed fleece)",
+      "Sangat hangat",
+      "Tali hoodie dan kantong depan"
+    ],
+    "inTheBox": [
+      "Jaket Hoodie Fleece Tebal"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Cotton Fleece" },
+      { "label": "Ketebalan", "value": "Tebal (300+ gsm)" },
+      { "label": "Tipe", "value": "Hoodie Pullover/Zipper" },
+      { "label": "Warna", "value": "Abu-abu, Hitam, Navy" }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Kemeja Batik Lengan Pendek",
+    "category": "baju",
+    "price": 180000,
+    "image": "assets/img/product/Kemeja Batik Lengan Pendek.jpg",
+    "badge": "Batik",
+    "rating": 4.5,
+    "galleryImages": [
+      "assets/img/product/Kemeja Batik Lengan Pendek.jpg",
+      "assets/img/product/Kemeja Batik Lengan Pendek-2.jpg",
+      "assets/img/product/Kemeja Batik Lengan Pendek-3.jpg",
+      "assets/img/product/Kemeja Batik Lengan Pendek-4.jpg",
+      "assets/img/product/Kemeja Batik Lengan Pendek-5.jpg"
+    ],
+    "shortDescription": "Kemeja batik pria lengan pendek dengan motif modern. Bahan katun adem, cocok untuk acara semi-formal.",
+    "longDescription": "Kemeja batik ini memadukan tradisi dan gaya modern. Bahan katun primisima yang adem dan motif yang elegan, cocok untuk kerja atau kondangan.",
+    "features": [
+      "Bahan Katun Primisima",
+      "Motif Batik Modern (Printing/Cap)",
+      "Lengan Pendek",
+      "Potongan Reguler"
+    ],
+    "inTheBox": [
+      "Kemeja Batik Lengan Pendek"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Katun Primisima" },
+      { "label": "Potongan", "value": "Regular Fit" },
+      { "label": "Lengan", "value": "Pendek" }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Batik Modern Slim Fit",
+    "category": "baju",
+    "price": 220000,
+    "image": "assets/img/product/Batik Modern Slim Fit.jpg",
+    "badge": "",
+    "rating": 4.2,
+    "galleryImages": [
+      "assets/img/product/Batik Modern Slim Fit.jpg",
+      "assets/img/product/Batik Modern Slim Fit-2.jpg",
+      "assets/img/product/Batik Modern Slim Fit-3.jpg",
+      "assets/img/product/Batik Modern Slim Fit-4.jpg",
+      "assets/img/product/Batik Modern Slim Fit-5.jpg"
+    ],
+    "shortDescription": "Kemeja batik lengan panjang dengan potongan slim fit yang modern. Bahan katun berkualitas.",
+    "longDescription": "Tampil lebih ramping dan modern dengan kemeja batik slim fit. Bahan katun yang nyaman pas di badan, menonjolkan postur Anda.",
+    "features": [
+      "Bahan Katun Berkualitas",
+      "Motif Batik Modern",
+      "Potongan Slim Fit",
+      "Lengan Panjang"
+    ],
+    "inTheBox": [
+      "Batik Modern Slim Fit"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Katun" },
+      { "label": "Potongan", "value": "Slim Fit" },
+      { "label": "Lengan", "value": "Panjang" }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Celana Jeans Denim Slim",
+    "category": "celana",
+    "price": 350000,
+    "image": "assets/img/product/Celana Jeans Denim Slim.jpg",
+    "badge": "Best Seller",
+    "rating": 4.8,
+    "galleryImages": [
+      "assets/img/product/Celana Jeans Denim Slim.jpg",
+      "assets/img/product/Celana Jeans Denim Slim-2.jpg",
+      "assets/img/product/Celana Jeans Denim Slim-3.jpg",
+      "assets/img/product/Celana Jeans Denim Slim-4.jpg",
+      "assets/img/product/Celana Jeans Denim Slim-5.jpg"
+    ],
+    "shortDescription": "Celana jeans pria dengan bahan denim stretch. Potongan slim fit yang nyaman dan trendi.",
+    "longDescription": "Celana jeans ini dibuat dari bahan denim berkualitas dengan campuran stretch (elastane) sehingga nyaman dipakai bergerak. Potongan slim fit yang tidak terlalu ketat namun pas.",
+    "features": [
+      "Bahan Denim Stretch (Melar)",
+      "Potongan Slim Fit",
+      "Warna Blue Wash / Black",
+      "Nyaman dipakai harian"
+    ],
+    "inTheBox": [
+      "Celana Jeans Denim Slim"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Denim (98% Katun, 2% Elastane)" },
+      { "label": "Potongan", "value": "Slim Fit" },
+      { "label": "Tipe", "value": "Celana Panjang" }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Celana Jeans Sobek Pria",
+    "category": "celana",
+    "price": 380000,
+    "image": "assets/img/product/Celana Jeans Sobek Pria.jpg",
+    "badge": "Trendy",
+    "rating": 4.3,
+    "galleryImages": [
+      "assets/img/product/Celana Jeans Sobek Pria.jpg",
+      "assets/img/product/Celana Jeans Sobek Pria-2.jpg",
+      "assets/img/product/Celana Jeans Sobek Pria-3.jpg",
+      "assets/img/product/Celana Jeans Sobek Pria-4.jpg",
+      "assets/img/product/Celana Jeans Sobek Pria-5.jpg"
+    ],
+    "shortDescription": "Celana jeans pria model sobek-sobek (ripped jeans). Gaya streetwear yang keren dan modern.",
+    "longDescription": "Celana jeans dengan aksen ripped (sobek) yang ditempatkan secara strategis untuk gaya streetwear. Bahan denim yang nyaman untuk aktivitas santai.",
+    "features": [
+      "Model Ripped (Sobek)",
+      "Bahan Denim",
+      "Potongan Slim Fit / Skinny",
+      "Gaya Streetwear"
+    ],
+    "inTheBox": [
+      "Celana Jeans Sobek Pria"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Denim" },
+      { "label": "Gaya", "value": "Ripped Jeans" },
+      { "label": "Potongan", "value": "Slim Fit" }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Celana Pendek Chinos Santai",
+    "category": "celana",
+    "price": 150000,
+    "image": "assets/img/product/Celana Pendek Chinos Santai.jpg",
+    "badge": "",
+    "rating": 4.1,
+    "galleryImages": [
+      "assets/img/product/Celana Pendek Chinos Santai.jpg",
+      "assets/img/product/Celana Pendek Chinos Santai-2.jpg",
+      "assets/img/product/Celana Pendek Chinos Santai-3.jpg",
+      "assets/img/product/Celana Pendek Chinos Santai-4.jpg",
+      "assets/img/product/Celana Pendek Chinos Santai-5.jpg"
+    ],
+    "shortDescription": "Celana pendek pria bahan chinos (katun twill). Nyaman, adem, dan cocok untuk santai.",
+    "longDescription": "Pilihan tepat untuk hari yang santai. Celana pendek chinos ini terbuat dari bahan katun twill yang lembut dan adem, dengan potongan di atas lutut yang pas.",
+    "features": [
+      "Bahan Katun Twill (Chinos)",
+      "Potongan di atas lutut",
+      "Adem dan nyaman",
+      "Banyak pilihan warna"
+    ],
+    "inTheBox": [
+      "Celana Pendek Chinos Santai"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Katun Twill" },
+      { "label": "Tipe", "value": "Celana Pendek" },
+      { "label": "Warna", "value": "Krem, Hitam, Abu-abu, Navy" }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Celana Pendek Cargo Outdoor",
+    "category": "celana",
+    "price": 180000,
+    "image": "assets/img/product/Celana Pendek Cargo Outdoor.jpg",
+    "badge": "Hot",
+    "rating": 4.4,
+    "galleryImages": [
+      "assets/img/product/Celana Pendek Cargo Outdoor.jpg",
+      "assets/img/product/Celana Pendek Cargo Outdoor-2.jpg",
+      "assets/img/product/Celana Pendek Cargo Outdoor-3.jpg",
+      "assets/img/product/Celana Pendek Cargo Outdoor-4.jpg",
+      "assets/img/product/Celana Pendek Cargo Outdoor-5.jpg"
+    ],
+    "shortDescription": "Celana pendek pria model cargo dengan banyak kantong. Bahan kuat, cocok untuk aktivitas outdoor.",
+    "longDescription": "Celana pendek fungsional dengan banyak kantong (cargo) untuk menyimpan barang. Bahan ripstop yang kuat membuatnya awet untuk kegiatan luar ruangan.",
+    "features": [
+      "Model Cargo (Banyak Kantong)",
+      "Bahan Ripstop (Kuat)",
+      "Tahan lama",
+      "Fungsional"
+    ],
+    "inTheBox": [
+      "Celana Pendek Cargo Outdoor"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Katun Ripstop" },
+      { "label": "Tipe", "value": "Celana Pendek Cargo" },
+      { "label": "Warna", "value": "Hijau Army, Krem, Hitam" }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Celana Training Jogger Sport",
+    "category": "celana",
+    "price": 200000,
+    "image": "assets/img/product/Celana Training Jogger Sport.jpg",
+    "badge": "Sport",
+    "rating": 4.5,
+    "galleryImages": [
+      "assets/img/product/Celana Training Jogger Sport.jpg",
+      "assets/img/product/Celana Training Jogger Sport-2.jpg",
+      "assets/img/product/Celana Training Jogger Sport-3.jpg",
+      "assets/img/product/Celana Training Jogger Sport-4.jpg",
+      "assets/img/product/Celana Training Jogger Sport-5.jpg"
+    ],
+    "shortDescription": "Celana training/jogger pants untuk olahraga. Bahan fleece atau baby terry yang menyerap keringat.",
+    "longDescription": "Celana yang nyaman untuk olahraga atau bersantai di rumah. Bahan yang lembut dan menyerap keringat, dengan karet di pinggang dan pergelangan kaki.",
+    "features": [
+      "Bahan Baby Terry / Fleece",
+      "Menyerap Keringat",
+      "Potongan Jogger",
+      "Pinggang karet"
+    ],
+    "inTheBox": [
+      "Celana Training Jogger Sport"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Baby Terry" },
+      { "label": "Tipe", "value": "Jogger Pants" },
+      { "label": "Warna", "value": "Hitam, Abu-abu Misty" }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Celana Training Strip Samping",
+    "category": "celana",
+    "price": 175000,
+    "image": "assets/img/product/Celana Training Strip Samping.jpg",
+    "badge": "",
+    "rating": 4,
+    "galleryImages": [
+      "assets/img/product/Celana Training Strip Samping.jpg",
+      "assets/img/product/Celana Training Strip Samping-2.jpg",
+      "assets/img/product/Celana Training Strip Samping-3.jpg",
+      "assets/img/product/Celana Training Strip Samping-4.jpg",
+      "assets/img/product/Celana Training Strip Samping-5.jpg"
+    ],
+    "shortDescription": "Celana training model klasik dengan strip di bagian samping. Bahan parasut ringan.",
+    "longDescription": "Celana training bergaya retro dengan strip samping. Bahan parasut yang ringan, cocok untuk lari atau gaya sporty kasual.",
+    "features": [
+      "Bahan Parasut Ringan",
+      "Desain Retro (Strip Samping)",
+      "Pinggang karet",
+      "Nyaman untuk olahraga ringan"
+    ],
+    "inTheBox": [
+      "Celana Training Strip Samping"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Parasut" },
+      { "label": "Tipe", "value": "Track Pants" },
+      { "label": "Warna", "value": "Hitam, Navy" }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Celana Kantor Bahan Formal",
+    "category": "celana",
+    "price": 250000,
+    "image": "assets/img/product/Celana Kantor Bahan Formal.jpg",
+    "badge": "Kerja",
+    "rating": 4.6,
+    "galleryImages": [
+      "assets/img/product/Celana Kantor Bahan Formal.jpg",
+      "assets/img/product/Celana Kantor Bahan Formal-2.jpg",
+      "assets/img/product/Celana Kantor Bahan Formal-3.jpg",
+      "assets/img/product/Celana Kantor Bahan Formal-4.jpg",
+      "assets/img/product/Celana Kantor Bahan Formal-5.jpg"
+    ],
+    "shortDescription": "Celana bahan pria untuk kerja. Potongan regular fit, bahan semi-wool yang rapi.",
+    "longDescription": "Celana formal standar untuk kebutuhan kerja. Dibuat dari bahan semi-wool/polyester yang tidak mudah kusut dan terlihat profesional sepanjang hari.",
+    "features": [
+      "Bahan Semi-Wool/Polyester",
+      "Potongan Regular Fit",
+      "Tidak mudah kusut",
+      "Tampilan formal"
+    ],
+    "inTheBox": [
+      "Celana Kantor Bahan Formal"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Semi-Wool" },
+      { "label": "Potongan", "value": "Regular Fit" },
+      { "label": "Tipe", "value": "Formal/Kerja" },
+      { "label": "Warna", "value": "Hitam, Abu-abu Tua" }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Celana Kantor Ankle Pants",
+    "category": "celana",
+    "price": 270000,
+    "image": "assets/img/product/Celana Kantor Ankle Pants.jpg",
+    "badge": "New",
+    "rating": 4.7,
+    "galleryImages": [
+      "assets/img/product/Celana Kantor Ankle Pants.jpg",
+      "assets/img/product/Celana Kantor Ankle Pants-2.jpg",
+      "assets/img/product/Celana Kantor Ankle Pants-3.jpg",
+      "assets/img/product/Celana Kantor Ankle Pants-4.jpg",
+      "assets/img/product/Celana Kantor Ankle Pants-5.jpg"
+    ],
+    "shortDescription": "Celana kantor formal dengan potongan modern 'ankle pants'. Terlihat profesional dan trendi.",
+    "longDescription": "Tingkatkan penampilan kantor Anda dengan celana ankle pants ini. Dibuat dari bahan semi-wool yang nyaman dan sedikit stretch, memberikan kenyamanan sepanjang hari tanpa terlihat kaku.",
+    "features": [
+      "Potongan Ankle Pants (di atas mata kaki)",
+      "Bahan Semi-Wool (stretch)",
+      "Pinggang mid-rise",
+      "Desain formal modern"
+    ],
+    "inTheBox": [
+      "Celana Kantor Ankle Pants"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Semi-Wool Stretch" },
+      { "label": "Potongan", "value": "Slim Fit, Ankle" },
+      { "label": "Tipe", "value": "Formal/Kerja" },
+      { "label": "Warna", "value": "Hitam, Navy, Abu-abu" }
+    ]
+  },
+{
+    "id": 31,
+    "name": "Tas Tangan Kulit Premium",
+    "category": "accessories",
+    "price": 1299000,
+    "originalPrice": null,
+    "image": "assets/img/product/product-1.webp",
+    "badge": "Baru",
+    "rating": 4.5,
+    "galleryImages": [
+      "assets/img/product/product-1.webp",
+      "assets/img/product/product-1-variant.webp",
+      "assets/img/product/product-1-gallery-1.webp",
+      "assets/img/product/product-1-gallery-2.webp",
+      "assets/img/product/product-1-gallery-3.webp"
+    ],
+    "shortDescription": "Tas tangan wanita elegan dari kulit premium, cocok untuk kerja atau acara formal.",
+    "longDescription": "Dibuat dari 100% kulit asli, tas ini memiliki kompartemen utama yang luas dengan ritsleting pengaman. Dilengkapi tali selempang yang bisa dilepas-pasang untuk gaya serbaguna.",
+    "features": [
+      "100% Kulit Asli (Premium)",
+      "Tali Selempang Lepas-Pasang",
+      "Kompartemen Internal Luas",
+      "Penutup Ritsleting Logam"
+    ],
+    "inTheBox": [
+      "Tas Tangan Kulit Premium",
+      "Tali Selempang",
+      "Kantong Debu (Dust Bag)"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Kulit Asli" },
+      { "label": "Ukuran", "value": "30cm x 22cm x 14cm" },
+      { "label": "Tipe", "value": "Tas Tangan & Selempang" },
+      { "label": "Warna", "value": "Coklat (Tan)" }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Jaket Hoodie Pria Kasual",
+    "category": "clothing",
+    "price": 899000,
+    "originalPrice": 1100000,
+    "image": "assets/img/product/product-4.webp",
+    "badge": "Diskon",
+    "rating": 4.0,
+    "galleryImages": [
+      "assets/img/product/product-4.webp",
+      "assets/img/product/product-4-variant.webp",
+      "assets/img/product/product-4-gallery-1.webp",
+      "assets/img/product/product-4-gallery-2.webp",
+      "assets/img/product/product-4-gallery-3.webp"
+    ],
+    "shortDescription": "Jaket hoodie pria kasual bahan fleece tebal yang nyaman dan hangat.",
+    "longDescription": "Hoodie esensial untuk lemari pakaian Anda. Terbuat dari bahan katun fleece yang lembut di dalam dan kuat di luar. Cocok untuk cuaca dingin atau gaya sehari-hari.",
+    "features": [
+      "Bahan Katun Fleece Tebal",
+      "Kantong Kangaroo di Depan",
+      "Tali Hoodie Adjustable",
+      "Potongan Regular Fit"
+    ],
+    "inTheBox": [
+      "Jaket Hoodie Pria"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Katun Fleece (Gramasi 280)" },
+      { "label": "Fit", "value": "Regular" },
+      { "label": "Warna", "value": "Abu-abu Muda, Hitam, Navy" }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Kemeja Flanel Kotak-Kotak",
+    "category": "clothing",
+    "price": 1550000,
+    "originalPrice": null,
+    "image": "assets/img/product/product-7.webp",
+    "badge": "Limited",
+    "rating": 5.0,
+    "galleryImages": [
+      "assets/img/product/product-7.webp",
+      "assets/img/product/product-7-variant.webp",
+      "assets/img/product/product-7-gallery-1.webp",
+      "assets/img/product/product-7-gallery-2.webp",
+      "assets/img/product/product-7-gallery-3.webp"
+    ],
+    "shortDescription": "Kemeja flanel lengan panjang dengan motif kotak-kotak klasik yang timeless.",
+    "longDescription": "Bahan flanel katun yang lembut, disikat (brushed) untuk kehangatan ekstra. Cocok untuk gaya kasual, layering, atau outer. Potongan regular fit yang nyaman.",
+    "features": [
+      "Bahan 100% Katun Flanel",
+      "Motif Kotak-Kotak Klasik",
+      "Lengan Panjang",
+      "Potongan Regular Fit",
+      "Dua Kantong Depan"
+    ],
+    "inTheBox": [
+      "Kemeja Flanel Kotak-Kotak"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Katun Flanel" },
+      { "label": "Fit", "value": "Regular" },
+      { "label": "Warna", "value": "Biru-Putih, Merah-Hitam, Hijau-Navy" }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Sepatu Lari Pria",
+    "category": "fashion",
+    "price": 9750000,
+    "originalPrice": null,
+    "image": "assets/img/product/product-12.webp",
+    "badge": "Flash Sale",
+    "rating": 3.0,
+    "galleryImages": [
+      "assets/img/product/product-12.webp",
+      "assets/img/product/product-12-variant.webp",
+      "assets/img/product/product-12-gallery-1.webp",
+      "assets/img/product/product-12-gallery-2.webp",
+      "assets/img/product/product-12-gallery-3.webp"
+    ],
+    "shortDescription": "Sepatu lari pria dengan bantalan responsif untuk performa maksimal di segala medan.",
+    "longDescription": "Didesain untuk pelari serius, sepatu ini memiliki upper mesh yang breathable dan sol tengah dengan teknologi bantalan busa terbaru untuk mengembalikan energi di setiap langkah. Sol luar karet memberikan traksi superior.",
+    "features": [
+      "Upper Mesh Breathable",
+      "Sol Tengah Busa Responsif",
+      "Sol Luar Karet Traksi Tinggi",
+      "Desain Ringan"
+    ],
+    "inTheBox": [
+      "Sepasang Sepatu Lari Pria"
+    ],
+    "specifications": [
+      { "label": "Tipe", "value": "Lari (Road Running)" },
+      { "label": "Bahan", "value": "Engineered Mesh, Busa EVA, Karet" },
+      { "label": "Drop", "value": "8mm" },
+      { "label": "Warna", "value": "Putih/Abu-abu" }
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Lampu Meja Dekorasi Minimalis",
+    "category": "homegoods",
+    "price": 225000,
+    "originalPrice": null,
+    "image": "assets/img/product/product-11.webp",
+    "badge": "Diskon",
+    "rating": 4.0,
+    "galleryImages": [
+      "assets/img/product/product-11.webp",
+      "assets/img/product/product-11-variant.webp",
+      "assets/img/product/product-9-gallery-1.webp",
+      "assets/img/product/product-9-gallery-2.webp",
+      "assets/img/product/product-9-gallery-3.webp"
+    ],
+    "shortDescription": "Lampu meja dengan desain minimalis modern, cocok untuk kamar tidur atau ruang kerja.",
+    "longDescription": "Ciptakan suasana hangat dengan lampu meja ini. Menggunakan bahan dasar keramik premium dan kap lampu kain berkualitas yang menyebarkan cahaya dengan lembut.",
+    "features": [
+      "Desain Skandinavia Minimalis",
+      "Bahan Kaki Keramik",
+      "Kap Lampu Kain Linen",
+      "Switch On/Off pada Kabel"
+    ],
+    "inTheBox": [
+      "Lampu Meja Dekorasi",
+      "Bohlam LED E27 (Bonus)"
+    ],
+    "specifications": [
+      { "label": "Tipe", "value": "Lampu Meja" },
+      { "label": "Bahan", "value": "Keramik, Kain Linen" },
+      { "label": "Fitting", "value": "E27 (Maks 40W)" },
+      { "label": "Dimensi", "value": "Tinggi 40cm" }
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Tote Bag Kanvas Hitam Putih",
+    "category": "accessories",
+    "price": 185000,
+    "originalPrice": null,
+    "image": "assets/img/product/product-9.webp",
+    "badge": "",
+    "rating": 4.5,
+    "galleryImages": [
+      "assets/img/product/product-9.webp",
+      "assets/img/product/product-9-variant.webp",
+      "assets/img/product/product-9-gallery-11.webp",
+      "assets/img/product/product-9-gallery-22.webp",
+      "assets/img/product/product-9-gallery-33.webp"
+    ],
+    "shortDescription": "Tote bag bahan kanvas tebal dengan desain two-tone yang simpel dan modern.",
+    "longDescription": "Tas serbaguna yang cocok untuk kuliah, kerja, atau santai. Dibuat dari bahan kanvas katun tebal yang awet dan kuat. Kompartemen utama luas tanpa ritsleting.",
+    "features": [
+      "Bahan Kanvas Katun Tebal",
+      "Desain Two-tone (Hitam & Putih Gading)",
+      "Tali Bahu yang Kuat",
+      "Kompartemen Terbuka"
+    ],
+    "inTheBox": [
+      "Tote Bag Kanvas"
+    ],
+    "specifications": [
+      { "label": "Tipe", "value": "Tote Bag" },
+      { "label": "Bahan", "value": "Kanvas Katun" },
+      { "label": "Ukuran", "value": "40cm x 35cm x 10cm" }
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Kacamata Gaya Vintage",
+    "category": "accessories",
+    "price": 150000,
+    "originalPrice": null,
+    "image": "assets/img/product/product-3.webp",
+    "badge": "Terbaru",
+    "rating": 3.0,
+    "galleryImages": [
+      "assets/img/product/product-3.webp",
+      "assets/img/product/product-3-variant.webp",
+      "assets/img/product/product-3-gallery-1.webp",
+      "assets/img/product/product-3-gallery-2.webp",
+      "assets/img/product/product-3-gallery-3.webp"
+    ],
+    "shortDescription": "Kacamata gaya dengan frame vintage yang trendi, dilengkapi proteksi UV400.",
+    "longDescription": "Lengkapi penampilan Anda dengan kacamata hitam bergaya vintage ini. Lensa berkualitas tinggi melindungi mata Anda dari sinar UVA dan UVB berbahaya.",
+    "features": [
+      "Desain Frame Vintage (Round)",
+      "Proteksi UV400",
+      "Bahan Frame Polikarbonat Ringan",
+      "Lensa Anti Gores"
+    ],
+    "inTheBox": [
+      "Kacamata Gaya Vintage",
+      "Kain Pembersih Mikrofiber",
+      "Soft Case (Pouch)"
+    ],
+    "specifications": [
+      { "label": "Tipe", "value": "Sunglasses" },
+      { "label": "Bahan", "value": "Polikarbonat" },
+      { "label": "Proteksi", "value": "100% UV400" },
+      { "label": "Warna Lensa", "value": "Hitam, Coklat" }
+    ]
+  },
+{
+    "id": 38,
+    "name": "Sweater Hoodie Basic Polos",
+    "category": "clothing",
+    "price": 299000,
+    "originalPrice": 350000,
+    "image": "assets/img/product/product-4.webp",
+    "badge": "Best Value",
+    "rating": 5.0,
+    "galleryImages": [
+      "assets/img/product/product-4.webp",
+      "assets/img/product/product-4-variant.webp",
+      "assets/img/product/product-4-gallery-21.webp",
+      "assets/img/product/product-4-gallery-32.webp",
+      "assets/img/product/product-4-gallery-43.webp"
+    ],
+    "shortDescription": "Sweater hoodie polos bahan fleece yang nyaman untuk aktivitas harian.",
+    "longDescription": "Pilihan tepat untuk gaya santai yang hemat. Sweater ini memiliki potongan simpel tanpa resleting (pullover), bahan lembut, dan sangat pas untuk dipakai nongkrong atau di rumah.",
+    "features": [
+      "Bahan Fleece Lembut",
+      "Model Pullover (Tanpa Resleting)",
+      "Tali Hoodie Adjustable",
+      "Harga Terjangkau"
+    ],
+    "inTheBox": [
+      "Sweater Hoodie Basic"
+    ],
+    "specifications": [
+      "Bahan: Fleece",
+      "Fit: Regular",
+      "Warna: Hitam, Abu-abu Muda, Navy"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Set Pisau Dapur Serbaguna",
+    "category": "homegoods",
+    "price": 199000,
+    "originalPrice": 250000,
+    "image": "assets/img/product/product-5.webp",
+    "badge": "Diskon",
+    "rating": 3.5,
+    "galleryImages": [
+      "assets/img/product/product-5.webp",
+      "assets/img/product/product-5-variant.webp",
+      "assets/img/product/product-5-gallery-1.webp",
+      "assets/img/product/product-5-gallery-2.webp",
+      "assets/img/product/product-5-gallery-3.webp"
+    ],
+    "shortDescription": "Set pisau dapur 5-in-1 dengan bahan stainless steel anti karat dan blok kayu.",
+    "longDescription": "Lengkapi dapur Anda dengan set pisau tajam ini. Terdiri dari pisau koki, pisau roti, pisau utilitas, dan pisau pengupas. Dilengkapi dengan gunting dapur dan blok kayu estetik.",
+    "features": [
+      "Bahan Stainless Steel Anti Karat",
+      "Gagang Ergonomis Anti Slip",
+      "Sangat Tajam dan Tahan Lama",
+      "Blok Penyimpanan Kayu"
+    ],
+    "inTheBox": [
+      "1x Pisau Koki (8 inci)",
+      "1x Pisau Roti (8 inci)",
+      "1x Pisau Utilitas (5 inci)",
+      "1x Pisau Pengupas (3.5 inci)",
+      "1x Gunting Dapur",
+      "1x Blok Pisau Kayu"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Stainless Steel 3CR13" },
+      { "label": "Bahan Blok", "value": "Kayu Pinus" },
+      { "label": "Jumlah", "value": "6 Buah (Termasuk Blok)" }
+    ]
+  },
+{
+    "id": 40,
+    "name": "Tas Punggung Laptop Urban",
+    "category": "accessories",
+    "price": 85000,
+    "originalPrice": null,
+    "image": "assets/img/product/product-6.webp",
+    "badge": "Promo",
+    "rating": 4.0,
+    "galleryImages": [
+      "assets/img/product/product-6.webp",
+      "assets/img/product/product-6-variant.webp",
+      "assets/img/product/product-6-gallery-1.webp",
+      "assets/img/product/product-6-gallery-2.webp",
+      "assets/img/product/product-6-gallery-3.webp"
+    ],
+    "shortDescription": "Tas punggung laptop desain urban dengan banyak kompartemen dan bahan anti air.",
+    "longDescription": "Tas ini didesain untuk kaum urban yang dinamis. Memiliki slot laptop terpisah hingga 15.6 inci dan port USB charging eksternal (power bank tidak termasuk).",
+    "features": [
+      "Bahan Oxford Anti Air",
+      "Slot Laptop Terpisah (fit 15.6 inci)",
+      "Port USB Charging Eksternal",
+      "Bantalan Punggung Ergonomis"
+    ],
+    "inTheBox": [
+      "Tas Punggung Urban",
+      "Kabel Ekstensi USB Internal"
+    ],
+    "specifications": [
+      "Bahan: Kain Oxford",
+      "Tipe: Ransel Laptop",
+      "Ukuran: 45cm x 30cm x 15cm"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Jaket Denim Wanita Klasik",
+    "category": "clothing",
+    "price": 120000,
+    "originalPrice": null,
+    "image": "assets/img/product/product-7.webp",
+    "badge": "Terbaru",
+    "rating": 3.5,
+    "galleryImages": [
+      "assets/img/product/product-7.webp",
+      "assets/img/product/product-7-variant.webp",
+      "assets/img/product/product-7-gallery-11.webp",
+      "assets/img/product/product-7-gallery-22.webp",
+      "assets/img/product/product-7-gallery-33.webp"
+    ],
+    "shortDescription": "Jaket denim wanita bergaya klasik dengan potongan modern yang nyaman.",
+    "longDescription": "Jaket denim esensial yang tidak pernah ketinggalan zaman. Dibuat dari bahan 100% katun denim berkualitas yang nyaman untuk layering di segala cuaca.",
+    "features": [
+      "Bahan 100% Katun Denim",
+      "Potongan Regular Fit",
+      "Dua Kantong Depan dengan Kancing",
+      "Kancing Logam Kuat"
+    ],
+    "inTheBox": [
+      "Jaket Denim Wanita"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Katun Denim" },
+      { "label": "Fit", "value": "Regular" },
+      { "label": "Warna", "value": "Biru Muda (Light Wash)" }
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Vas Bunga Keramik Estetik",
+    "category": "homegoods",
+    "price": 99000,
+    "originalPrice": null,
+    "image": "assets/img/product/product-8.webp",
+    "badge": "",
+    "rating": 5.0,
+    "galleryImages": [
+      "assets/img/product/product-8.webp",
+      "assets/img/product/product-8-variant.webp",
+      "assets/img/product/product-8-gallery-1.webp",
+      "assets/img/product/product-8-gallery-2.webp",
+      "assets/img/product/product-8-gallery-3.webp"
+    ],
+    "shortDescription": "Vas bunga keramik dengan desain donat estetik, menambah keindahan ruangan Anda.",
+    "longDescription": "Vas keramik berkualitas tinggi dengan finishing matte yang modern. Desainnya yang unik (bentuk donat/berlubang) cocok untuk bunga kering, pampas, atau sebagai pajangan dekoratif.",
+    "features": [
+      "Bahan Keramik Berkualitas",
+      "Finishing Matte Halus",
+      "Desain Estetik (Donut Vase)",
+      "Ukuran Medium"
+    ],
+    "inTheBox": [
+      "Vas Bunga Keramik"
+    ],
+    "specifications": [
+      { "label": "Bahan", "value": "Keramik (Stoneware)" },
+      { "label": "Ukuran", "value": "Tinggi 18cm, Lebar 17cm" },
+      { "label": "Warna", "value": "Putih Krem, Hitam Matte" }
+    ]
+  }
+]
